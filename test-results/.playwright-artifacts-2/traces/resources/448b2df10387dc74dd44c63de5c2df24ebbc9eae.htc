@@ -1,0 +1,123 @@
+2:"[project]/node_modules/next/dist/next-devtools/userspace/app/segment-explorer-node.js [app-client] (ecmascript)"
+3:"/_next/static/chunks/_1y1v96mcifbfq._.js"
+4:I["$2",["$3"],"SegmentViewNode"]
+6:"$Sreact.fragment"
+1b:"[project]/src/components/ShopState.tsx [app-client] (ecmascript)"
+1c:I["$1b",["$3"],"ShopProvider"]
+1e:"[project]/node_modules/next/dist/client/components/layout-router.js [app-client] (ecmascript)"
+1f:I["$1e",["$3"],"default"]
+21:"[project]/node_modules/next/dist/client/components/render-from-template-context.js [app-client] (ecmascript)"
+22:I["$21",["$3"],"default"]
+42:"[project]/src/components/Header.tsx [app-client] (ecmascript)"
+43:"/_next/static/chunks/_0psrxeo3k72et._.js"
+44:I["$42",["$3","$43"],"Header"]
+6a:"[project]/node_modules/next/dist/lib/framework/boundary-components.js [app-client] (ecmascript)"
+6b:I["$6a",["$3"],"OutletBoundary"]
+6d:"$Sreact.suspense"
+7a:"ViewportBoundary"
+7b:I["$6a",["$3"],"$7a"]
+84:"MetadataBoundary"
+85:I["$6a",["$3"],"$84"]
+:HL["/_next/static/chunks/%5Broot-of-the-server%5D__0pk1qwu7krd4b._.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200","style"]
+9:D"$13"
+9:D"$a"
+9:D"$15"
+24:D"$26"
+24:D"$25"
+24:D"$28"
+24:D"$27"
+24:D"$29"
+24:[["$","title",null,{"children":"404: This page could not be found."},"$27","$2a",1],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}},"$27","$2d",1],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404},"$27","$2e",1],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."},"$27","$30",1]},"$27","$2f",1]]},"$27","$2c",1]},"$27","$2b",1]]
+9:["$","html",null,{"lang":"en","className":"dark chivo_61efc97f-module__2fMX9G__variable space_grotesk_1d8c5cc8-module__-5dOoa__variable h-full antialiased","children":[["$","head",null,{"children":["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"},"$a","$17",1]},"$a","$16",1],["$","body",null,{"className":"bg-[#050607] font-body-md text-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed","children":["$","div",null,{"className":"relative mx-auto flex min-h-screen w-full max-w-[430px] flex-col bg-surface shadow-[0_0_80px_rgba(0,0,0,0.9)] lg:max-w-none lg:shadow-none","children":["$","$L1c",null,{"children":["$","$L1f",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L22",null,{},null,"$20",1],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":["$","$L4","c-not-found",{"type":"not-found","pagePath":"__next_builtin__not-found.js","children":["$24",[]]},null,"$23",0],"forbidden":"$undefined","unauthorized":"$undefined","segmentViewBoundaries":[["$","$L4",null,{"type":"boundary:not-found","pagePath":"__next_builtin__not-found.js@boundary"},null,"$31",1],"$undefined","$undefined",["$","$L4",null,{"type":"boundary:global-error","pagePath":"__next_builtin__global-error.js"},null,"$32",1]]},null,"$1d",1]},"$a","$1a",1]},"$a","$19",1]},"$a","$18",1]]},"$a","$14",1]
+37:X
+3b:D"$3f"
+3b:D"$3c"
+3b:D"$40"
+3b:[["$","$L44",null,{"title":"Support","showBack":true},"$3c","$41",1],["$","main",null,{"className":"flex flex-col relative w-full pt-16 pb-safe bg-surface min-h-screen","children":["$","div",null,{"className":"flex flex-col w-full px-margin-mobile pt-4 pb-32 gap-4 lg:max-w-4xl lg:mx-auto lg:grid lg:grid-cols-2 lg:items-start","children":[["$","section",null,{"className":"relative rounded-xl bg-surface-container-low p-4 shadow-lg overflow-hidden lg:col-span-2","children":[["$","div",null,{"className":"absolute -top-10 -right-10 w-36 h-36 rounded-full bg-primary-fixed/10 blur-2xl pointer-events-none"},"$3c","$48",1],["$","span",null,{"className":"font-label-caps text-label-caps uppercase text-primary-fixed tracking-widest","children":"ATHLETE DESK"},"$3c","$49",1],["$","h1",null,{"className":"font-headline-md text-headline-md uppercase text-primary mt-1","children":"HELP & SUPPORT"},"$3c","$4a",1],["$","p",null,{"className":"font-body-sm text-[13px] text-on-surface-variant mt-2","children":"Real humans, zero bots. Our performance team is online 24/7 for orders, protocols, and batch questions."},"$3c","$4b",1],["$","div",null,{"className":"flex gap-2 mt-3","children":[["$","a",null,{"href":"/profile","className":"flex-1 h-10 bg-primary-fixed text-on-primary-fixed font-label-caps text-label-caps rounded-lg flex items-center justify-center uppercase font-bold active:scale-[0.98] transition-transform","children":"TRACK ORDER"},"$3c","$4d",1],["$","a",null,{"href":"#faq","className":"flex-1 h-10 bg-surface-container-high text-primary-fixed font-label-caps text-label-caps rounded-lg flex items-center justify-center uppercase font-bold hover:bg-surface-bright transition-colors","children":"QUICK FAQ"},"$3c","$4e",1]]},"$3c","$4c",1]]},"$3c","$47",1],["$","div",null,{"className":"grid grid-cols-3 gap-2 lg:col-span-2","children":[["$","div","ISO 9001",{"className":"bg-surface-container rounded-xl p-3 flex flex-col items-center text-center gap-1","children":[["$","span",null,{"className":"material-symbols-outlined text-primary-fixed text-[22px]","children":"verified_user"},"$3c","$51",1],["$","span",null,{"className":"font-label-caps text-[9px] uppercase text-on-surface tracking-wide","children":"ISO 9001"},"$3c","$52",1],["$","span",null,{"className":"font-body-sm text-[9px] text-outline leading-tight","children":"Quality system"},"$3c","$53",1]]},"$3c","$50",0],["$","div","GMP CERTIFIED",{"className":"bg-surface-container rounded-xl p-3 flex flex-col items-center text-center gap-1","children":[["$","span",null,{"className":"material-symbols-outlined text-primary-fixed text-[22px]","children":"science"},"$3c","$55",1],["$","span",null,{"className":"font-label-caps text-[9px] uppercase text-on-surface tracking-wide","children":"GMP CERTIFIED"},"$3c","$56",1],["$","span",null,{"className":"font-body-sm text-[9px] text-outline leading-tight","children":"Pharma-grade facility"},"$3c","$57",1]]},"$3c","$54",0],["$","div","INFORMED-SPORT",{"className":"bg-surface-container rounded-xl p-3 flex flex-col items-center text-center gap-1","children":[["$","span",null,{"className":"material-symbols-outlined text-primary-fixed text-[22px]","children":"fact_check"},"$3c","$59",1],["$","span",null,{"className":"font-label-caps text-[9px] uppercase text-on-surface tracking-wide","children":"INFORMED-SPORT"},"$3c","$5a",1],"$L5b"]},"$3c","$58",0]]},"$3c","$4f",1],["$L5c","$L5d","$L5e","$L5f"],"$L60","$L61"]},"$3c","$46",1]},"$3c","$45",1],"$L62"]
+64:D"$67"
+64:D"$65"
+64:D"$69"
+64:["$","$L6b",null,{"children":["$","$6d",null,{"name":"Next.MetadataOutlet","children":"$@6e"},"$65","$6c",1]},"$65","$68",1]
+38:[["children",{"s":"__PAGE__","h":1026,"d":{"r":["$","$6","c",{"children":[["$","$L4","c-page",{"type":"page","pagePath":"support/page.tsx","children":"$3b"},null,"$3a",1],[["$","script","script-0",{"src":"/_next/static/chunks/_0psrxeo3k72et._.js","async":true,"nonce":"$undefined"},null,"$63",0]],"$64"]},null,"$39",0],"p":false,"v":null}}]]
+33:[["children",{"s":"support","h":1026,"d":{"r":["$","$6","c",{"children":[null,["$","$L1f",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L22",null,{},null,"$36",1],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined","segmentViewBoundaries":["$undefined","$undefined","$undefined","$undefined"]},null,"$35",1]]},null,"$34",0],"p":false,"v":"$37"},"c":"$Q38"}]]
+70:D"$73"
+70:D"$71"
+70:D"$74"
+70:null
+75:D"$77"
+75:D"$76"
+75:D"$79"
+7c:D"$7e"
+7c:D"$7d"
+75:["$","$L7b","8ad07d9cv",{"children":"$L7c"},"$76","$78",1]
+7f:D"$81"
+7f:D"$80"
+7f:D"$83"
+88:D"$8a"
+88:D"$89"
+8b:D"$8d"
+8b:D"$8c"
+8b:D"$8e"
+8b:null
+7f:["$","$L85","8ad07d9cm",{"children":[["$","div",null,{"hidden":true,"children":["$","$6d",null,{"name":"Next.Metadata","children":"$L88"},"$80","$87",1]},"$80","$86",1],"$8b"]},"$80","$82",1]
+0:{"q":"","i":true,"S":true,"r":"$undefined","b":"development","t":{"t":{"s":"","h":1042,"d":{"r":["$","$L4","layout",{"type":"layout","pagePath":"layout.tsx","children":["$","$6","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/%5Broot-of-the-server%5D__0pk1qwu7krd4b._.css","precedence":"next_static/chunks/[root-of-the-server]__0pk1qwu7krd4b._.css","crossOrigin":"$undefined","nonce":"$undefined"},null,"$7",0],["$","script","script-0",{"src":"/_next/static/chunks/_1y1v96mcifbfq._.js","async":true,"nonce":"$undefined"},null,"$8",0]],"$9"]},null,"$5",1]},null,"$1",0],"p":false,"v":null},"c":"$Q33"},"h":{"r":["$","$6","h",{"children":["$70","$75","$7f"]},null,"$6f",0],"p":false,"v":null}},"c":["","support?_rsc=vClZu19IumFClqRu"],"_revealAfter":"$@8f"}
+d8:"[project]/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)"
+d9:I["$d8",["$3","$43"],""]
+37:C
+5b:D"$91"
+5b:["$","span",null,{"className":"font-body-sm text-[9px] text-outline leading-tight","children":"Batch tested"},"$3c","$90",1]
+5c:D"$93"
+5c:["$","section","lab-tests",{"id":"lab-tests","className":"scroll-mt-20 rounded-xl bg-surface-container p-4 shadow-lg","children":[["$","div",null,{"className":"flex items-center gap-2 mb-2","children":[["$","span",null,{"className":"material-symbols-outlined text-primary-fixed text-[20px]","children":"science"},"$3c","$95",1],["$","h2",null,{"className":"font-headline-sm text-[14px] uppercase text-primary","children":"Informed-Sport & Lab Tests"},"$3c","$96",1]]},"$3c","$94",1],["$","p",null,{"className":"font-body-sm text-[13px] text-on-surface-variant leading-relaxed","children":"Every APEX LABS batch is manufactured in an ISO 9001 and GMP-certified facility and screened by an Informed-Sport accredited laboratory. We test for heavy metals, microbial contamination, and over 250 WADA-prohibited substances. Batch certificates are linked to the QR code on every tub and stored in your profile under Lab Reports."},"$3c","$97",1]]},"$3c","$92",0]
+5d:D"$99"
+5d:["$","section","shipping",{"id":"shipping","className":"scroll-mt-20 rounded-xl bg-surface-container p-4 shadow-lg","children":[["$","div",null,{"className":"flex items-center gap-2 mb-2","children":[["$","span",null,{"className":"material-symbols-outlined text-primary-fixed text-[20px]","children":"local_shipping"},"$3c","$9b",1],["$","h2",null,{"className":"font-headline-sm text-[14px] uppercase text-primary","children":"Shipping & Logistics"},"$3c","$9c",1]]},"$3c","$9a",1],["$","p",null,{"className":"font-body-sm text-[13px] text-on-surface-variant leading-relaxed","children":"Orders above â‚¹1,499 ship free via express courier. Metro orders placed before 4 PM are dispatched the same day and arrive within 24-48 hours. Non-metro deliveries take 3-5 business days. You will receive live tracking by SMS and email the moment your parcel leaves the facility."},"$3c","$9d",1]]},"$3c","$98",0]
+5e:D"$9f"
+5e:["$","section","returns",{"id":"returns","className":"scroll-mt-20 rounded-xl bg-surface-container p-4 shadow-lg","children":[["$","div",null,{"className":"flex items-center gap-2 mb-2","children":[["$","span",null,{"className":"material-symbols-outlined text-primary-fixed text-[20px]","children":"assignment_return"},"$3c","$a1",1],["$","h2",null,{"className":"font-headline-sm text-[14px] uppercase text-primary","children":"Returns & Refunds"},"$3c","$a2",1]]},"$3c","$a0",1],["$","p",null,{"className":"font-body-sm text-[13px] text-on-surface-variant leading-relaxed","children":"Unopened products can be returned within 14 days of delivery for a full refund. Opened products are protected by a 30-day quality guarantee covering manufacturing defects. Refunds are processed to the original payment method within 5-7 business days of inspection."},"$3c","$a3",1]]},"$3c","$9e",0]
+5f:D"$a5"
+5f:["$","section","privacy",{"id":"privacy","className":"scroll-mt-20 rounded-xl bg-surface-container p-4 shadow-lg","children":[["$","div",null,{"className":"flex items-center gap-2 mb-2","children":[["$","span",null,{"className":"material-symbols-outlined text-primary-fixed text-[20px]","children":"shield"},"$3c","$a7",1],["$","h2",null,{"className":"font-headline-sm text-[14px] uppercase text-primary","children":"Privacy & Terms"},"$3c","$a8",1]]},"$3c","$a6",1],["$","p",null,{"className":"font-body-sm text-[13px] text-on-surface-variant leading-relaxed","children":"We collect only the data required to fulfil your order and personalise your athlete profile. We never sell personal information. Payment data is tokenised by our PCI-DSS compliant gateway and never stored on APEX LABS servers. You can request export or deletion of your data at any time from Personal Details."},"$3c","$a9",1]]},"$3c","$a4",0]
+60:D"$ab"
+60:["$","section",null,{"id":"faq","className":"scroll-mt-20 flex flex-col gap-2 lg:col-span-2","children":[["$","div",null,{"className":"flex items-center gap-2 mt-2","children":[["$","span",null,{"className":"material-symbols-outlined text-primary-fixed text-[20px]","children":"help"},"$3c","$ad",1],["$","h2",null,{"className":"font-headline-sm text-[14px] uppercase text-primary","children":"Help Center & FAQs"},"$3c","$ae",1]]},"$3c","$ac",1],[["$","details","How fast is express delivery?",{"className":"group rounded-xl bg-surface-container p-3.5 shadow-lg","children":[["$","summary",null,{"className":"flex items-center justify-between gap-3 cursor-pointer list-none","children":[["$","span",null,{"className":"font-body-sm text-[13px] text-on-surface font-medium","children":"How fast is express delivery?"},"$3c","$b1",1],["$","span",null,{"className":"material-symbols-outlined text-outline text-[20px] group-open:rotate-45 transition-transform","children":"add"},"$3c","$b2",1]]},"$3c","$b0",1],["$","p",null,{"className":"font-body-sm text-[12px] text-on-surface-variant leading-relaxed mt-2","children":"Metro orders placed before 4 PM ship same day and typically arrive within 24-48 hours. Non-metro pin codes receive delivery within 3-5 business days. Every order above â‚¹1,499 ships free."},"$3c","$b3",1]]},"$3c","$af",0],["$","details","Are your batches third-party tested?",{"className":"group rounded-xl bg-surface-container p-3.5 shadow-lg","children":[["$","summary",null,{"className":"flex items-center justify-between gap-3 cursor-pointer list-none","children":[["$","span",null,{"className":"font-body-sm text-[13px] text-on-surface font-medium","children":"Are your batches third-party tested?"},"$3c","$b6",1],["$","span",null,{"className":"material-symbols-outlined text-outline text-[20px] group-open:rotate-45 transition-transform","children":"add"},"$3c","$b7",1]]},"$3c","$b5",1],["$","p",null,{"className":"font-body-sm text-[12px] text-on-surface-variant leading-relaxed mt-2","children":"Yes. Every production batch is screened for heavy metals, microbials, and banned substances by an Informed-Sport accredited laboratory. Batch certificates are published under Lab Reports in your profile."},"$3c","$b8",1]]},"$3c","$b4",0],["$","details","Can I return an opened tub?",{"className":"group rounded-xl bg-surface-container p-3.5 shadow-lg","children":[["$","summary",null,{"className":"flex items-center justify-between gap-3 cursor-pointer list-none","children":[["$","span",null,{"className":"font-body-sm text-[13px] text-on-surface font-medium","children":"Can I return an opened tub?"},"$3c","$bb",1],["$","span",null,{"className":"material-symbols-outlined text-outline text-[20px] group-open:rotate-45 transition-transform","children":"add"},"$3c","$bc",1]]},"$3c","$ba",1],["$","p",null,{"className":"font-body-sm text-[12px] text-on-surface-variant leading-relaxed mt-2","children":"Unopened products can be returned within 14 days of delivery for a full refund. Opened products are covered by our 30-day quality guarantee if you experience a manufacturing defect."},"$3c","$bd",1]]},"$3c","$b9",0],["$","details","Which voucher codes are active?",{"className":"group rounded-xl bg-surface-container p-3.5 shadow-lg","children":[["$","summary",null,{"className":"flex items-center justify-between gap-3 cursor-pointer list-none","children":[["$","span",null,{"className":"font-body-sm text-[13px] text-on-surface font-medium","children":"Which voucher codes are active?"},"$3c","$c0",1],["$","span",null,{"className":"material-symbols-outlined text-outline text-[20px] group-open:rotate-45 transition-transform","children":"add"},"$3c","$c1",1]]},"$3c","$bf",1],["$","p",null,{"className":"font-body-sm text-[12px] text-on-surface-variant leading-relaxed mt-2","children":"APEX25 unlocks 25% off your first stack and stacks with free express shipping on orders above â‚¹1,499. One voucher per order."},"$3c","$c2",1]]},"$3c","$be",0],["$","details","Do you ship internationally?",{"className":"group rounded-xl bg-surface-container p-3.5 shadow-lg","children":["$Lc4","$Lc5"]},"$3c","$c3",0]]]},"$3c","$aa",1]
+61:D"$c7"
+61:["$","div",null,{"className":"bg-surface-container-low rounded-xl p-4 flex items-center gap-3 border border-outline-variant/20 lg:col-span-2","children":[["$","span",null,{"className":"material-symbols-outlined text-primary-fixed text-[22px]","children":"mail"},"$3c","$c8",1],["$","div",null,{"className":"min-w-0","children":[["$","p",null,{"className":"font-label-caps text-[10px] uppercase text-primary tracking-wide","children":"EMAIL THE DESK"},"$3c","$ca",1],["$","p",null,{"className":"font-body-sm text-[12px] text-on-surface-variant truncate","children":"support@apexlabs.in"},"$3c","$cb",1]]},"$3c","$c9",1]]},"$3c","$c6",1]
+62:D"$cd"
+62:D"$cc"
+62:D"$cf"
+d1:D"$d5"
+d1:D"$d2"
+d1:D"$d7"
+d1:["$","$Ld9","home",{"className":"flex flex-col items-center justify-center gap-0.5 h-full w-full transition-colors py-1 text-on-surface-variant hover:text-on-surface","href":"/","children":[["$","span",null,{"className":"material-symbols-outlined text-[22px]","children":"home"},"$cc","$da",1],["$","span",null,{"className":"font-label-caps text-[10px] uppercase tracking-wider","children":"Home"},"$cc","$db",1]]},"$d2","$d6",1]
+dc:D"$e0"
+dc:D"$dd"
+dc:D"$e2"
+dc:["$","$Ld9","categories",{"className":"flex flex-col items-center justify-center gap-0.5 h-full w-full transition-colors py-1 text-on-surface-variant hover:text-on-surface","href":"/categories","children":[["$","span",null,{"className":"material-symbols-outlined text-[22px]","children":"grid_view"},"$cc","$e3",1],["$","span",null,{"className":"font-label-caps text-[10px] uppercase tracking-wider","children":"Categories"},"$cc","$e4",1]]},"$dd","$e1",1]
+e5:D"$e9"
+e5:D"$e6"
+e5:D"$eb"
+e5:["$","$Ld9","shop",{"className":"flex flex-col items-center justify-center gap-0.5 h-full w-full transition-colors py-1 text-on-surface-variant hover:text-on-surface","href":"/product","children":[["$","span",null,{"className":"material-symbols-outlined text-[22px]","children":"bolt"},"$cc","$ec",1],["$","span",null,{"className":"font-label-caps text-[10px] uppercase tracking-wider","children":"Shop"},"$cc","$ed",1]]},"$e6","$ea",1]
+ee:D"$f2"
+ee:D"$ef"
+ee:D"$f4"
+ee:["$","$Ld9","cart",{"className":"flex flex-col items-center justify-center gap-0.5 h-full w-full transition-colors py-1 text-on-surface-variant hover:text-on-surface","href":"/cart","children":[["$","span",null,{"className":"material-symbols-outlined text-[22px]","children":"shopping_cart"},"$cc","$f5",1],["$","span",null,{"className":"font-label-caps text-[10px] uppercase tracking-wider","children":"Cart"},"$cc","$f6",1]]},"$ef","$f3",1]
+f7:D"$fb"
+f7:D"$f8"
+f7:D"$fd"
+f7:["$","$Ld9","profile",{"className":"flex flex-col items-center justify-center gap-0.5 h-full w-full transition-colors py-1 text-primary-fixed border-t-2 border-primary-fixed bg-surface-container-high/40","href":"/profile","children":[["$","span",null,{"className":"material-symbols-outlined text-[22px]","children":"person"},"$cc","$fe",1],["$","span",null,{"className":"font-label-caps text-[10px] uppercase tracking-wider","children":"Profile"},"$cc","$ff",1]]},"$f8","$fc",1]
+62:["$","nav",null,{"className":"fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-4px_24px_rgba(0,0,0,0.85)] lg:hidden","children":["$","div",null,{"className":"flex justify-around items-center h-16 px-gutter-mobile","children":["$d1","$dc","$e5","$ee","$f7"]},"$cc","$d0",1]},"$cc","$ce",1]
+c4:D"$101"
+c4:["$","summary",null,{"className":"flex items-center justify-between gap-3 cursor-pointer list-none","children":[["$","span",null,{"className":"font-body-sm text-[13px] text-on-surface font-medium","children":"Do you ship internationally?"},"$3c","$102",1],["$","span",null,{"className":"material-symbols-outlined text-outline text-[20px] group-open:rotate-45 transition-transform","children":"add"},"$3c","$103",1]]},"$3c","$100",1]
+c5:D"$105"
+c5:["$","p",null,{"className":"font-body-sm text-[12px] text-on-surface-variant leading-relaxed mt-2","children":"We currently ship across India. International dispatch is available for select APAC markets through our partner courier network - contact the athlete desk for a quote."},"$3c","$104",1]
+7c:D"$106"
+7c:[["$","meta","0",{"charSet":"utf-8"},"$65","$107",0],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"},"$65","$108",0]]
+10f:"[project]/node_modules/next/dist/lib/metadata/generate/icon-mark.js [app-client] (ecmascript)"
+110:I["$10f",["$3"],"IconMark"]
+6e:D"$109"
+6e:null
+88:D"$10a"
+88:[["$","title","0",{"children":"APEX LABS - Athletic Performance Nutrition"},"$65","$10b",0],["$","meta","1",{"name":"description","content":"Clinically validated athletic supplementation engineered without compromise"},"$65","$10c",0],["$","link","2",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"},"$65","$10d",0],["$","$L110","3",{},"$65","$10e",0]]
+8f:D"$113"
+8f:D"$115"
+8f:D"$116"
+8f:D"$117"
+8f:D"$118"
+8f:"$undefined"

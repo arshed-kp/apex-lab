@@ -1,0 +1,2283 @@
+
+> apex-labs-site@0.1.0 dev
+> next dev
+
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.132:3000
+✓ Ready in 661ms
+✓ Running next.config.ts took 50ms
+- Cache Components enabled
+- Partial Prefetching enabled
+
+ GET / 200 in 304ms (next.js: 136ms, application-code: 168ms)
+ GET / 200 in 51ms (next.js: 3ms, application-code: 48ms)
+ GET / 200 in 216ms (next.js: 19ms, application-code: 197ms)
+ GET /product 200 in 364ms (next.js: 34ms, application-code: 329ms)
+ GET /cart 200 in 72ms (next.js: 11ms, application-code: 61ms)
+ GET /categories 200 in 53ms (next.js: 11ms, application-code: 42ms)
+ GET /wishlist 200 in 66ms (next.js: 11ms, application-code: 56ms)
+ GET /categories 200 in 41ms (next.js: 6ms, application-code: 36ms)
+  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: "\\\\?\\C:\\e commerce\\apex-labs-site\\node_modules\\@types").
+  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: "\\\\?\\C:\\e commerce\\apex-labs-site\\node_modules\\enhanced-resolve").
+  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: "\\\\?\\C:\\e commerce\\apex-labs-site\\node_modules\\minimatch").
+  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (1.5s elapsed so far; last modified: "\\\\?\\C:\\e commerce\\apex-labs-site\\node_modules\\next\\dist\\esm\\server\\stream-utils").
+  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: "\\\\?\\C:\\e commerce\\apex-labs-site\\node_modules\\callsites").
+  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: "\\\\?\\C:\\e commerce\\apex-labs-site\\node_modules\\next\\dist\\client\\components\\concurrent-router-queue.js").
+  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (1.5s elapsed so far; last modified: "\\\\?\\C:\\e commerce\\apex-labs-site\\node_modules\\typed-array-byte-offset").
+✓ Compiled in 247ms
+ GET / 200 in 131ms (next.js: 32ms, application-code: 98ms)
+ GET /categories 200 in 107ms (next.js: 43ms, application-code: 64ms)
+✓ Compiled in 49ms
+ GET / 200 in 50ms (next.js: 8ms, application-code: 42ms)
+ GET /categories 200 in 47ms (next.js: 19ms, application-code: 28ms)
+ GET / 200 in 38ms (next.js: 3ms, application-code: 35ms)
+ GET /categories 200 in 37ms (next.js: 17ms, application-code: 20ms)
+✓ Compiled in 96ms
+[browser] ./src/app/product/page.tsx:46:9
+Error: the name `addToCart` is defined multiple times
+  44 |   const total = active.price * qty;
+  45 |
+> 46 |   const addToCart = () => {
+     |         ^^^^^^^^^
+  47 |     const product = PRODUCTS[0];
+  48 |     addItemToCart({ ...product, price: active.price, mrp: active.mrp, meta: `${FLAVORS[fla...
+  49 |     setAdded(true);
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/product/page.tsx [Client Component Browser]
+    ./src/app/product/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/product/page.tsx [Client Component SSR]
+    ./src/app/product/page.tsx [Server Component] 
+[browser] ./src/app/product/page.tsx:46:9
+Error: the name `addToCart` is defined multiple times
+  44 |   const total = active.price * qty;
+  45 |
+> 46 |   const addToCart = () => {
+     |         ^^^^^^^^^
+  47 |     const product = PRODUCTS[0];
+  48 |     addItemToCart({ ...product, price: active.price, mrp: active.mrp, meta: `${FLAVORS[fla...
+  49 |     setAdded(true);
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/product/page.tsx [Client Component Browser]
+    ./src/app/product/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/product/page.tsx [Client Component SSR]
+    ./src/app/product/page.tsx [Server Component] 
+✓ Compiled in 32ms
+ GET /categories 200 in 36ms (next.js: 19ms, application-code: 17ms)
+ GET / 200 in 40ms (next.js: 6ms, application-code: 34ms)
+✓ Compiled in 39ms
+✓ Compiled in 37ms
+⚠ Fast Refresh had to perform a full reload when ./src/components/ShopState.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+✓ Compiled in 36ms
+ GET / 200 in 89ms (next.js: 4ms, application-code: 85ms)
+✓ Compiled in 97ms
+⚠ Fast Refresh had to perform a full reload when ./src/components/ShopState.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+✓ Compiled in 54ms
+ GET / 200 in 52ms (next.js: 5ms, application-code: 46ms)
+✓ Compiled in 82ms
+⨯ ./src/app/cart/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/cart/page.tsx [Client Component Browser]
+    ./src/app/cart/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/cart/page.tsx [Client Component SSR]
+    ./src/app/cart/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/cart/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/cart/page.tsx [Client Component Browser]
+    ./src/app/cart/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/cart/page.tsx [Client Component SSR]
+    ./src/app/cart/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/cart/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/cart/page.tsx [Client Component Browser]
+    ./src/app/cart/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/cart/page.tsx [Client Component SSR]
+    ./src/app/cart/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/cart/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/cart/page.tsx [Client Component Browser]
+    ./src/app/cart/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/cart/page.tsx [Client Component SSR]
+    ./src/app/cart/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/categories/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { [33mPRODUCTS[0m, useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/categories/page.tsx [Client Component Browser]
+    ./src/app/categories/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/categories/page.tsx [Client Component SSR]
+    ./src/app/categories/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/categories/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { [33mPRODUCTS[0m, useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/categories/page.tsx [Client Component Browser]
+    ./src/app/categories/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/categories/page.tsx [Client Component SSR]
+    ./src/app/categories/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/categories/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { [33mPRODUCTS[0m, useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/categories/page.tsx [Client Component Browser]
+    ./src/app/categories/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/categories/page.tsx [Client Component SSR]
+    ./src/app/categories/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/categories/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { [33mPRODUCTS[0m, useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/categories/page.tsx [Client Component Browser]
+    ./src/app/categories/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/categories/page.tsx [Client Component SSR]
+    ./src/app/categories/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useEffect, useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { [33mPRODUCTS[0m, useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useEffect, useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { [33mPRODUCTS[0m, useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useEffect, useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { [33mPRODUCTS[0m, useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useEffect, useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { [33mPRODUCTS[0m, useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useEffect, useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { [33mPRODUCTS[0m, useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useEffect, useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { [33mPRODUCTS[0m, useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useEffect, useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { [33mPRODUCTS[0m, useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useEffect, useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { [33mPRODUCTS[0m, useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/product/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { useShop, [33mPRODUCTS[0m } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m6 |[0m [36mimport[0m { useRouter } [36mfrom[0m [32m"next/navigation"[0m;
+  [90m7 |[0m [36mimport[0m [33mLink[0m [36mfrom[0m [32m"next/link"[0m;
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/product/page.tsx [Client Component Browser]
+    ./src/app/product/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/product/page.tsx [Client Component SSR]
+    ./src/app/product/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/product/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { useShop, [33mPRODUCTS[0m } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m6 |[0m [36mimport[0m { useRouter } [36mfrom[0m [32m"next/navigation"[0m;
+  [90m7 |[0m [36mimport[0m [33mLink[0m [36mfrom[0m [32m"next/link"[0m;
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/product/page.tsx [Client Component Browser]
+    ./src/app/product/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/product/page.tsx [Client Component SSR]
+    ./src/app/product/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/product/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { useShop, [33mPRODUCTS[0m } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m6 |[0m [36mimport[0m { useRouter } [36mfrom[0m [32m"next/navigation"[0m;
+  [90m7 |[0m [36mimport[0m [33mLink[0m [36mfrom[0m [32m"next/link"[0m;
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/product/page.tsx [Client Component Browser]
+    ./src/app/product/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/product/page.tsx [Client Component SSR]
+    ./src/app/product/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/product/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { useShop, [33mPRODUCTS[0m } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m6 |[0m [36mimport[0m { useRouter } [36mfrom[0m [32m"next/navigation"[0m;
+  [90m7 |[0m [36mimport[0m [33mLink[0m [36mfrom[0m [32m"next/link"[0m;
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/product/page.tsx [Client Component Browser]
+    ./src/app/product/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/product/page.tsx [Client Component SSR]
+    ./src/app/product/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useEffect, useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { [33mPRODUCTS[0m, useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useEffect, useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { [33mPRODUCTS[0m, useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useEffect, useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { [33mPRODUCTS[0m, useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useEffect, useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { [33mPRODUCTS[0m, useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useEffect, useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { [33mPRODUCTS[0m, useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useEffect, useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { [33mPRODUCTS[0m, useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useEffect, useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { [33mPRODUCTS[0m, useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { useEffect, useState } [36mfrom[0m [32m"react"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mHeader[0m } [36mfrom[0m [32m"@/components/Header"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m [36mimport[0m { [33mBottomNav[0m } [36mfrom[0m [32m"@/components/BottomNav"[0m;
+  [90m6 |[0m [36mimport[0m { [33mPRODUCTS[0m, useShop } [36mfrom[0m [32m"@/components/ShopState"[0m;
+  [90m7 |[0m
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+✓ Compiled in 96ms
+[browser] ./src/app/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  2 |
+  3 | import { useEffect, useState } from "react";
+> 4 | import { Header } from "@/components/Header";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { BottomNav } from "@/components/BottomNav";
+  6 | import { PRODUCTS, useShop } from "@/components/ShopState";
+  7 |
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found 
+[browser] ./src/app/product/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { Header } from "@/components/Header";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { useShop, PRODUCTS } from "@/components/ShopState";
+  6 | import { useRouter } from "next/navigation";
+  7 | import Link from "next/link";
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+Import traces:
+  Client Component Browser:
+    ./src/app/product/page.tsx [Client Component Browser]
+    ./src/app/product/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/product/page.tsx [Client Component SSR]
+    ./src/app/product/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found 
+[browser] ./src/app/cart/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { Header } from "@/components/Header";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { BottomNav } from "@/components/BottomNav";
+  6 | import { useShop } from "@/components/ShopState";
+  7 |
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+Import traces:
+  Client Component Browser:
+    ./src/app/cart/page.tsx [Client Component Browser]
+    ./src/app/cart/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/cart/page.tsx [Client Component SSR]
+    ./src/app/cart/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found 
+[browser] ./src/app/categories/page.tsx:4:1
+Error: Module not found: Can't resolve '@/components/Header'
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { Header } from "@/components/Header";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { BottomNav } from "@/components/BottomNav";
+  6 | import { PRODUCTS, useShop } from "@/components/ShopState";
+  7 |
+
+Import map: aliased to relative './src/components/Header' inside of [project]/
+
+Import traces:
+  Client Component Browser:
+    ./src/app/categories/page.tsx [Client Component Browser]
+    ./src/app/categories/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/categories/page.tsx [Client Component SSR]
+    ./src/app/categories/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found 
+✓ Compiled in 76ms
+ GET / 200 in 46ms (next.js: 14ms, application-code: 33ms)
+✓ Compiled in 86ms
+✓ Compiled in 75ms
+  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: "\\\\?\\C:\\e commerce\\apex-labs-site\\node_modules\\playwright-core\\types\\protocol.d.ts").
+✓ Compiled in 134ms
+ GET / 200 in 93ms (next.js: 6ms, application-code: 87ms)
+ GET / 200 in 33ms (next.js: 4ms, application-code: 30ms)
+✓ Compiled in 297ms
+ GET / 200 in 157ms (next.js: 22ms, application-code: 135ms)
+✓ Compiled in 286ms
+✓ Compiled in 213ms
+✓ Compiled in 83ms
+✓ Compiled in 75ms
+ GET / 200 in 61ms (next.js: 7ms, application-code: 54ms)
+ GET / 200 in 44ms (next.js: 3ms, application-code: 41ms)
+ GET / 200 in 333ms (next.js: 3ms, application-code: 329ms)
+ GET / 200 in 640ms (next.js: 32ms, application-code: 608ms)
+ GET / 200 in 582ms (next.js: 5ms, application-code: 577ms)
+ GET / 200 in 345ms (next.js: 5ms, application-code: 340ms)
+ GET / 200 in 325ms (next.js: 5ms, application-code: 320ms)
+ GET / 200 in 139ms (next.js: 9ms, application-code: 129ms)
+ GET / 200 in 130ms (next.js: 5ms, application-code: 125ms)
+ GET / 200 in 118ms (next.js: 4ms, application-code: 115ms)
+ GET / 200 in 68ms (next.js: 2ms, application-code: 65ms)
+ GET / 200 in 161ms (next.js: 3ms, application-code: 158ms)
+ GET / 200 in 186ms (next.js: 9ms, application-code: 177ms)
+ GET / 200 in 152ms (next.js: 4ms, application-code: 148ms)
+ GET / 200 in 33ms (next.js: 1.7ms, application-code: 31ms)
+ GET / 200 in 42ms (next.js: 5ms, application-code: 37ms)
+ GET /categories 200 in 56ms (next.js: 6ms, application-code: 50ms)
+ GET / 200 in 53ms (next.js: 2ms, application-code: 51ms)
+ GET / 200 in 82ms (next.js: 8ms, application-code: 74ms)
+ GET /categories 200 in 35ms (next.js: 3ms, application-code: 32ms)
+ GET / 200 in 62ms (next.js: 3ms, application-code: 59ms)
+ GET / 200 in 335ms (next.js: 4ms, application-code: 331ms)
+ GET / 200 in 503ms (next.js: 6ms, application-code: 497ms)
+ GET / 200 in 423ms (next.js: 6ms, application-code: 417ms)
+ GET / 200 in 338ms (next.js: 12ms, application-code: 326ms)
+ GET / 200 in 327ms (next.js: 5ms, application-code: 323ms)
+ GET /categories 200 in 201ms (next.js: 10ms, application-code: 191ms)
+ GET /categories 200 in 163ms (next.js: 10ms, application-code: 153ms)
+ GET / 200 in 48ms (next.js: 3ms, application-code: 45ms)
+ GET / 200 in 112ms (next.js: 3ms, application-code: 109ms)
+ GET / 200 in 157ms (next.js: 4ms, application-code: 152ms)
+ GET /product 200 in 70ms (next.js: 4ms, application-code: 66ms)
+ GET /cart 200 in 72ms (next.js: 4ms, application-code: 68ms)
+ GET /product 200 in 52ms (next.js: 3ms, application-code: 50ms)
+ GET / 200 in 303ms (next.js: 5ms, application-code: 298ms)
+ GET / 200 in 609ms (next.js: 8ms, application-code: 601ms)
+ GET /cart 200 in 509ms (next.js: 6ms, application-code: 503ms)
+ GET /product 200 in 334ms (next.js: 3ms, application-code: 331ms)
+ GET /product 200 in 415ms (next.js: 2ms, application-code: 413ms)
+ GET /cart 200 in 280ms (next.js: 9ms, application-code: 271ms)
+ GET /cart 200 in 364ms (next.js: 5ms, application-code: 358ms)
+ GET / 200 in 64ms (next.js: 3ms, application-code: 61ms)
+ GET / 200 in 80ms (next.js: 5ms, application-code: 76ms)
+ GET / 200 in 37ms (next.js: 3ms, application-code: 34ms)
+ GET /product 200 in 51ms (next.js: 4ms, application-code: 47ms)
+ GET /product 200 in 287ms (next.js: 6ms, application-code: 280ms)
+ GET /product 200 in 230ms (next.js: 2ms, application-code: 228ms)
+○ Compiling /wishlist ...
+ GET /wishlist 200 in 1704ms (next.js: 131ms, application-code: 1574ms)
+ GET /product 200 in 208ms (next.js: 6ms, application-code: 201ms)
+ GET /product 200 in 296ms (next.js: 6ms, application-code: 290ms)
+ GET /wishlist 200 in 158ms (next.js: 3ms, application-code: 154ms)
+ GET /product 200 in 941ms (next.js: 5ms, application-code: 936ms)
+ GET /product 200 in 1452ms (next.js: 16ms, application-code: 1436ms)
+ GET /product 200 in 1369ms (next.js: 6ms, application-code: 1363ms)
+ GET /wishlist 200 in 776ms (next.js: 50ms, application-code: 726ms)
+ GET /product 200 in 1176ms (next.js: 45ms, application-code: 1131ms)
+ GET /product 200 in 853ms (next.js: 5ms, application-code: 848ms)
+ GET /wishlist 200 in 346ms (next.js: 12ms, application-code: 335ms)
+ GET /wishlist 200 in 211ms (next.js: 20ms, application-code: 192ms)
+ GET / 200 in 569ms (next.js: 30ms, application-code: 539ms)
+ GET / 200 in 425ms (next.js: 5ms, application-code: 421ms)
+ GET / 200 in 356ms (next.js: 4ms, application-code: 352ms)
+ GET / 200 in 249ms (next.js: 19ms, application-code: 230ms)
+ GET / 200 in 47ms (next.js: 4ms, application-code: 44ms)
+ GET /categories 200 in 78ms (next.js: 3ms, application-code: 76ms)
+ GET /categories 200 in 112ms (next.js: 4ms, application-code: 108ms)
+ GET /categories 200 in 187ms (next.js: 12ms, application-code: 174ms)
+ GET / 200 in 614ms (next.js: 12ms, application-code: 602ms)
+ GET /categories 200 in 1418ms (next.js: 10ms, application-code: 1408ms)
+ GET / 200 in 2.1s (next.js: 84ms, application-code: 2.0s)
+ GET / 200 in 1227ms (next.js: 64ms, application-code: 1163ms)
+ GET /product 200 in 1756ms (next.js: 18ms, application-code: 1738ms)
+ GET /categories 200 in 1457ms (next.js: 35ms, application-code: 1423ms)
+ GET /categories 200 in 965ms (next.js: 57ms, application-code: 908ms)
+○ Compiling /journal ...
+ GET /product 200 in 1144ms (next.js: 12ms, application-code: 1132ms)
+ GET /product 200 in 1056ms (next.js: 119ms, application-code: 936ms)
+ GET / 200 in 659ms (next.js: 36ms, application-code: 623ms)
+ GET / 200 in 431ms (next.js: 3ms, application-code: 428ms)
+ GET / 200 in 307ms (next.js: 3ms, application-code: 304ms)
+ GET / 200 in 303ms (next.js: 1.3ms, application-code: 302ms)
+ GET / 200 in 210ms (next.js: 3ms, application-code: 207ms)
+ GET / 200 in 56ms (next.js: 3ms, application-code: 53ms)
+ GET / 200 in 355ms (next.js: 3ms, application-code: 353ms)
+ GET / 200 in 266ms (next.js: 6ms, application-code: 261ms)
+ GET / 200 in 237ms (next.js: 8ms, application-code: 229ms)
+ GET /categories 200 in 318ms (next.js: 28ms, application-code: 290ms)
+ GET /categories 200 in 452ms (next.js: 32ms, application-code: 419ms)
+ GET /categories 200 in 843ms (next.js: 8ms, application-code: 835ms)
+ GET /categories 200 in 518ms (next.js: 63ms, application-code: 455ms)
+ GET /product 200 in 2.5s (next.js: 226ms, application-code: 2.3s)
+ GET /product 200 in 1592ms (next.js: 85ms, application-code: 1507ms)
+ GET /product 200 in 1189ms (next.js: 22ms, application-code: 1166ms)
+ GET /cart 200 in 2.6s (next.js: 12ms, application-code: 2.6s)
+ GET /cart 200 in 2.0s (next.js: 139ms, application-code: 1889ms)
+ GET /product 200 in 903ms (next.js: 7ms, application-code: 896ms)
+ GET /cart 200 in 852ms (next.js: 3ms, application-code: 849ms)
+ GET /wishlist 200 in 812ms (next.js: 7ms, application-code: 805ms)
+ GET /wishlist 200 in 551ms (next.js: 11ms, application-code: 541ms)
+ GET /cart 200 in 678ms (next.js: 6ms, application-code: 673ms)
+ GET /wishlist 200 in 469ms (next.js: 4ms, application-code: 465ms)
+ GET /journal 200 in 671ms (next.js: 24ms, application-code: 648ms)
+ GET /journal 200 in 592ms (next.js: 3ms, application-code: 589ms)
+ GET /journal 200 in 488ms (next.js: 4ms, application-code: 485ms)
+ GET /wishlist 200 in 410ms (next.js: 8ms, application-code: 401ms)
+ GET /support 200 in 351ms (next.js: 27ms, application-code: 323ms)
+ GET /support 200 in 300ms (next.js: 4ms, application-code: 295ms)
+ GET / 200 in 19ms (next.js: 2.0ms, application-code: 17ms)
+ GET /categories 200 in 17ms (next.js: 1.5ms, application-code: 15ms)
+ GET /product 200 in 18ms (next.js: 1.9ms, application-code: 16ms)
+ GET /product 200 in 18ms (next.js: 2ms, application-code: 16ms)
+ GET /journal 200 in 22ms (next.js: 2ms, application-code: 20ms)
+ GET /support 200 in 22ms (next.js: 1.8ms, application-code: 20ms)
+ GET /categories 200 in 32ms (next.js: 1.5ms, application-code: 30ms)
+ GET /wishlist 200 in 19ms (next.js: 2ms, application-code: 17ms)
+ GET /cart 200 in 17ms (next.js: 2ms, application-code: 15ms)
+ GET / 200 in 17ms (next.js: 1.7ms, application-code: 16ms)
+ GET /categories 200 in 71ms (next.js: 3ms, application-code: 68ms)
+ GET /categories 200 in 45ms (next.js: 1.8ms, application-code: 43ms)
+✓ Compiled in 257ms
+✓ Compiled in 145ms
+✓ Compiled in 79ms
+✓ Compiled in 104ms
+✓ Compiled in 178ms
+✓ Compiled in 89ms
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+✓ Compiled in 106ms
+ GET /categories 200 in 63ms (next.js: 8ms, application-code: 55ms)
+✓ Compiled in 95ms
+ GET /cart 200 in 20ms (next.js: 1.9ms, application-code: 19ms)
+✓ Compiled in 102ms
+ GET /categories 200 in 30ms (next.js: 3ms, application-code: 27ms)
+✓ Compiled in 95ms
+✓ Compiled in 172ms
+ GET / 200 in 42ms (next.js: 4ms, application-code: 38ms)
+ GET / 200 in 40ms (next.js: 3ms, application-code: 36ms)
+ GET / 200 in 36ms (next.js: 2ms, application-code: 34ms)
+ GET /categories 200 in 57ms (next.js: 5ms, application-code: 52ms)
+ GET / 200 in 35ms (next.js: 2ms, application-code: 32ms)
+ GET /categories 200 in 37ms (next.js: 2ms, application-code: 35ms)
+ GET / 200 in 32ms (next.js: 1.8ms, application-code: 30ms)
+ GET / 200 in 26ms (next.js: 1.5ms, application-code: 25ms)
+ GET / 200 in 32ms (next.js: 1.6ms, application-code: 30ms)
+ GET /categories 200 in 49ms (next.js: 1.5ms, application-code: 47ms)
+ GET /categories 200 in 62ms (next.js: 2ms, application-code: 60ms)
+ GET /cart 200 in 90ms (next.js: 8ms, application-code: 83ms)
+ GET / 200 in 32ms (next.js: 3ms, application-code: 30ms)
+ GET /categories 200 in 42ms (next.js: 2.0ms, application-code: 40ms)
+ GET /categories 200 in 59ms (next.js: 5ms, application-code: 54ms)
+ GET /cart 200 in 49ms (next.js: 3ms, application-code: 46ms)
+✓ Compiled in 130ms
+✓ Compiled in 69ms
+ GET / 200 in 33ms (next.js: 3ms, application-code: 30ms)
+ GET / 200 in 28ms (next.js: 1.8ms, application-code: 26ms)
+ GET / 200 in 95ms (next.js: 5ms, application-code: 90ms)
+ GET / 200 in 57ms (next.js: 3ms, application-code: 54ms)
+ GET / 200 in 35ms (next.js: 4ms, application-code: 31ms)
+ GET / 200 in 54ms (next.js: 2.0ms, application-code: 52ms)
+ GET / 200 in 52ms (next.js: 3ms, application-code: 49ms)
+ GET /categories 200 in 50ms (next.js: 8ms, application-code: 42ms)
+ GET /product 200 in 43ms (next.js: 5ms, application-code: 38ms)
+ GET /cart 200 in 65ms (next.js: 5ms, application-code: 60ms)
+ GET /wishlist 200 in 26ms (next.js: 2.0ms, application-code: 24ms)
+ GET /journal 200 in 94ms (next.js: 7ms, application-code: 87ms)
+ GET /support 200 in 94ms (next.js: 6ms, application-code: 88ms)
+ GET /profile 200 in 89ms (next.js: 28ms, application-code: 61ms)
+ GET / 200 in 30ms (next.js: 1.6ms, application-code: 29ms)
+ GET /product 200 in 33ms (next.js: 2ms, application-code: 30ms)
+ GET /cart 200 in 128ms (next.js: 6ms, application-code: 122ms)
+ GET /cart 200 in 25ms (next.js: 2ms, application-code: 23ms)
+ GET /product 200 in 53ms (next.js: 5ms, application-code: 49ms)
+ GET /cart 200 in 66ms (next.js: 5ms, application-code: 60ms)
+ GET / 200 in 42ms (next.js: 1.6ms, application-code: 41ms)
+ GET /product 200 in 39ms (next.js: 4ms, application-code: 35ms)
+ GET /product 200 in 56ms (next.js: 5ms, application-code: 52ms)
+ GET /wishlist 200 in 49ms (next.js: 2ms, application-code: 47ms)
+ GET / 200 in 60ms (next.js: 2ms, application-code: 58ms)
+ GET /categories 200 in 42ms (next.js: 1.9ms, application-code: 40ms)
+ GET /categories 200 in 81ms (next.js: 3ms, application-code: 78ms)
+ GET /cart 200 in 74ms (next.js: 1.6ms, application-code: 72ms)
+ GET / 200 in 29ms (next.js: 2ms, application-code: 27ms)
+ GET /categories 200 in 32ms (next.js: 1.6ms, application-code: 30ms)
+ GET / 200 in 47ms (next.js: 3ms, application-code: 43ms)
+ GET /categories 200 in 48ms (next.js: 3ms, application-code: 45ms)
+ GET /product 200 in 53ms (next.js: 5ms, application-code: 48ms)
+ GET /journal 200 in 57ms (next.js: 7ms, application-code: 50ms)
+ GET /support 200 in 54ms (next.js: 4ms, application-code: 50ms)
+ GET /wishlist 200 in 37ms (next.js: 1.6ms, application-code: 35ms)
+ GET /cart 200 in 51ms (next.js: 3ms, application-code: 48ms)
+ GET /profile 200 in 36ms (next.js: 3ms, application-code: 33ms)
+ GET / 200 in 31ms (next.js: 1.9ms, application-code: 29ms)
+ GET / 200 in 33ms (next.js: 1.6ms, application-code: 31ms)
+ GET /categories 200 in 25ms (next.js: 1.2ms, application-code: 24ms)
+ GET /product 200 in 72ms (next.js: 6ms, application-code: 66ms)
+ GET /cart 200 in 66ms (next.js: 3ms, application-code: 63ms)
+ GET /wishlist 200 in 24ms (next.js: 1.9ms, application-code: 22ms)
+ GET /journal 200 in 39ms (next.js: 2ms, application-code: 36ms)
+ GET /support 200 in 34ms (next.js: 1.4ms, application-code: 33ms)
+ GET /profile 200 in 32ms (next.js: 3ms, application-code: 28ms)
+ GET / 200 in 41ms (next.js: 2ms, application-code: 39ms)
+ GET / 200 in 52ms (next.js: 2ms, application-code: 50ms)
+ GET / 200 in 33ms (next.js: 3ms, application-code: 30ms)
+ GET / 200 in 36ms (next.js: 2ms, application-code: 34ms)
+ GET / 200 in 55ms (next.js: 2ms, application-code: 52ms)
+ GET /categories 200 in 31ms (next.js: 4ms, application-code: 27ms)
+ GET /product 200 in 60ms (next.js: 6ms, application-code: 55ms)
+ GET /cart 200 in 66ms (next.js: 5ms, application-code: 61ms)
+ GET /wishlist 200 in 29ms (next.js: 1.5ms, application-code: 27ms)
+ GET /journal 200 in 87ms (next.js: 6ms, application-code: 81ms)
+ GET /support 200 in 43ms (next.js: 3ms, application-code: 40ms)
+ GET /profile 200 in 46ms (next.js: 4ms, application-code: 42ms)
+ GET / 200 in 39ms (next.js: 1.6ms, application-code: 37ms)
+ GET /product 200 in 39ms (next.js: 2ms, application-code: 36ms)
+ GET /cart 200 in 41ms (next.js: 4ms, application-code: 38ms)
+ GET /cart 200 in 31ms (next.js: 1.5ms, application-code: 29ms)
+ GET /product 200 in 35ms (next.js: 2ms, application-code: 33ms)
+ GET /cart 200 in 25ms (next.js: 1.4ms, application-code: 24ms)
+ GET / 200 in 39ms (next.js: 2ms, application-code: 36ms)
+ GET /product 200 in 28ms (next.js: 2ms, application-code: 25ms)
+ GET /product 200 in 49ms (next.js: 2.0ms, application-code: 47ms)
+ GET /wishlist 200 in 40ms (next.js: 4ms, application-code: 37ms)
+ GET / 200 in 30ms (next.js: 1.8ms, application-code: 28ms)
+ GET /categories 200 in 43ms (next.js: 2ms, application-code: 41ms)
+ GET /categories 200 in 93ms (next.js: 4ms, application-code: 89ms)
+ GET /cart 200 in 85ms (next.js: 4ms, application-code: 82ms)
+ GET / 200 in 43ms (next.js: 1.7ms, application-code: 41ms)
+ GET /categories 200 in 31ms (next.js: 1.9ms, application-code: 29ms)
+ GET / 200 in 33ms (next.js: 2ms, application-code: 31ms)
+ GET /categories 200 in 32ms (next.js: 1.7ms, application-code: 31ms)
+ GET /product 200 in 33ms (next.js: 3ms, application-code: 30ms)
+ GET /journal 200 in 93ms (next.js: 3ms, application-code: 90ms)
+ GET /support 200 in 73ms (next.js: 5ms, application-code: 68ms)
+ GET /wishlist 200 in 46ms (next.js: 2ms, application-code: 43ms)
+ GET /cart 200 in 54ms (next.js: 5ms, application-code: 49ms)
+ GET /profile 200 in 32ms (next.js: 2ms, application-code: 29ms)
+ GET / 200 in 32ms (next.js: 1.9ms, application-code: 30ms)
+ GET / 200 in 41ms (next.js: 3ms, application-code: 38ms)
+ GET /categories 200 in 31ms (next.js: 1.8ms, application-code: 29ms)
+ GET /product 200 in 51ms (next.js: 1.9ms, application-code: 49ms)
+ GET /cart 200 in 44ms (next.js: 3ms, application-code: 41ms)
+ GET /wishlist 200 in 22ms (next.js: 1.3ms, application-code: 21ms)
+ GET /journal 200 in 33ms (next.js: 1.4ms, application-code: 31ms)
+ GET /support 200 in 37ms (next.js: 2ms, application-code: 35ms)
+ GET /profile 200 in 25ms (next.js: 1.3ms, application-code: 24ms)
+ GET / 200 in 32ms (next.js: 1.9ms, application-code: 31ms)
+ GET / 200 in 40ms (next.js: 3ms, application-code: 37ms)
+ GET / 200 in 46ms (next.js: 1.5ms, application-code: 45ms)
+ GET / 200 in 30ms (next.js: 2ms, application-code: 28ms)
+ GET / 200 in 52ms (next.js: 2ms, application-code: 50ms)
+ GET /categories 200 in 20ms (next.js: 2ms, application-code: 18ms)
+ GET /product 200 in 50ms (next.js: 3ms, application-code: 47ms)
+ GET /cart 200 in 43ms (next.js: 1.8ms, application-code: 41ms)
+ GET /wishlist 200 in 23ms (next.js: 1.4ms, application-code: 21ms)
+ GET /journal 200 in 22ms (next.js: 3ms, application-code: 19ms)
+ GET /support 200 in 26ms (next.js: 2ms, application-code: 24ms)
+ GET /profile 200 in 26ms (next.js: 1.3ms, application-code: 25ms)
+ GET / 200 in 27ms (next.js: 1.4ms, application-code: 26ms)
+ GET /product 200 in 39ms (next.js: 1.7ms, application-code: 37ms)
+ GET /cart 200 in 39ms (next.js: 2ms, application-code: 37ms)
+ GET /cart 200 in 24ms (next.js: 1.4ms, application-code: 23ms)
+ GET /product 200 in 46ms (next.js: 2ms, application-code: 44ms)
+ GET /cart 200 in 26ms (next.js: 2.0ms, application-code: 24ms)
+ GET / 200 in 26ms (next.js: 1.7ms, application-code: 25ms)
+ GET /product 200 in 36ms (next.js: 1.3ms, application-code: 35ms)
+ GET /product 200 in 42ms (next.js: 3ms, application-code: 39ms)
+ GET /wishlist 200 in 37ms (next.js: 2ms, application-code: 34ms)
+ GET / 200 in 33ms (next.js: 1.8ms, application-code: 31ms)
+ GET /categories 200 in 43ms (next.js: 2ms, application-code: 41ms)
+ GET /categories 200 in 50ms (next.js: 4ms, application-code: 46ms)
+ GET /cart 200 in 73ms (next.js: 5ms, application-code: 67ms)
+ GET / 200 in 29ms (next.js: 2ms, application-code: 27ms)
+ GET /categories 200 in 35ms (next.js: 1.9ms, application-code: 33ms)
+ GET / 200 in 47ms (next.js: 5ms, application-code: 41ms)
+ GET /categories 200 in 56ms (next.js: 3ms, application-code: 54ms)
+ GET /product 200 in 64ms (next.js: 8ms, application-code: 56ms)
+ GET /journal 200 in 116ms (next.js: 3ms, application-code: 113ms)
+ GET /support 200 in 84ms (next.js: 6ms, application-code: 78ms)
+ GET /wishlist 200 in 48ms (next.js: 5ms, application-code: 43ms)
+ GET /cart 200 in 53ms (next.js: 5ms, application-code: 48ms)
+ GET /profile 200 in 54ms (next.js: 3ms, application-code: 51ms)
+ GET / 200 in 27ms (next.js: 3ms, application-code: 24ms)
+ GET / 200 in 36ms (next.js: 3ms, application-code: 33ms)
+ GET /categories 200 in 27ms (next.js: 1.7ms, application-code: 26ms)
+ GET /product 200 in 59ms (next.js: 4ms, application-code: 54ms)
+ GET /cart 200 in 46ms (next.js: 1.6ms, application-code: 44ms)
+ GET /wishlist 200 in 22ms (next.js: 1.5ms, application-code: 20ms)
+ GET /journal 200 in 37ms (next.js: 1.2ms, application-code: 36ms)
+ GET /support 200 in 30ms (next.js: 1.3ms, application-code: 28ms)
+ GET /profile 200 in 25ms (next.js: 1.3ms, application-code: 24ms)
+ GET / 200 in 32ms (next.js: 1.9ms, application-code: 30ms)
+ GET / 200 in 41ms (next.js: 3ms, application-code: 39ms)
+ GET / 200 in 25ms (next.js: 2ms, application-code: 23ms)
+ GET / 200 in 24ms (next.js: 1.6ms, application-code: 22ms)
+ GET / 200 in 34ms (next.js: 1.9ms, application-code: 32ms)
+ GET /product 200 in 52ms (next.js: 4ms, application-code: 48ms)
+ GET /product 200 in 58ms (next.js: 5ms, application-code: 54ms)
+ GET /wishlist 200 in 29ms (next.js: 2ms, application-code: 27ms)
+ GET / 200 in 29ms (next.js: 3ms, application-code: 26ms)
+ GET / 200 in 25ms (next.js: 3ms, application-code: 22ms)
+ GET / 200 in 34ms (next.js: 2.0ms, application-code: 32ms)
+ GET / 200 in 58ms (next.js: 2ms, application-code: 56ms)
+ GET / 200 in 32ms (next.js: 2ms, application-code: 30ms)
+ GET / 200 in 32ms (next.js: 1.6ms, application-code: 30ms)
+ GET / 200 in 54ms (next.js: 3ms, application-code: 51ms)
+ GET /categories 200 in 49ms (next.js: 5ms, application-code: 44ms)
+ GET /product 200 in 52ms (next.js: 8ms, application-code: 44ms)
+ GET /cart 200 in 85ms (next.js: 2ms, application-code: 83ms)
+ GET /wishlist 200 in 25ms (next.js: 1.9ms, application-code: 23ms)
+ GET /journal 200 in 26ms (next.js: 3ms, application-code: 23ms)
+ GET /support 200 in 79ms (next.js: 8ms, application-code: 72ms)
+ GET /profile 200 in 55ms (next.js: 5ms, application-code: 50ms)
+ GET / 200 in 28ms (next.js: 1.5ms, application-code: 27ms)
+ GET /product 200 in 35ms (next.js: 2.0ms, application-code: 33ms)
+ GET /cart 200 in 54ms (next.js: 2ms, application-code: 52ms)
+ GET /cart 200 in 26ms (next.js: 1.8ms, application-code: 24ms)
+ GET /product 200 in 35ms (next.js: 1.5ms, application-code: 34ms)
+ GET /cart 200 in 79ms (next.js: 4ms, application-code: 75ms)
+ GET / 200 in 37ms (next.js: 1.3ms, application-code: 36ms)
+ GET /product 200 in 30ms (next.js: 1.8ms, application-code: 28ms)
+ GET /product 200 in 131ms (next.js: 7ms, application-code: 124ms)
+ GET /wishlist 200 in 125ms (next.js: 6ms, application-code: 118ms)
+ GET /wishlist 200 in 28ms (next.js: 1.6ms, application-code: 27ms)
+ GET / 200 in 26ms (next.js: 1.6ms, application-code: 25ms)
+ GET /categories 200 in 35ms (next.js: 3ms, application-code: 31ms)
+ GET /categories 200 in 92ms (next.js: 5ms, application-code: 87ms)
+ GET /cart 200 in 85ms (next.js: 3ms, application-code: 82ms)
+ GET / 200 in 28ms (next.js: 1.5ms, application-code: 27ms)
+ GET /categories 200 in 28ms (next.js: 1.4ms, application-code: 26ms)
+ GET / 200 in 38ms (next.js: 2ms, application-code: 36ms)
+ GET /categories 200 in 42ms (next.js: 4ms, application-code: 38ms)
+ GET /product 200 in 42ms (next.js: 1.2ms, application-code: 41ms)
+ GET /journal 200 in 52ms (next.js: 1.8ms, application-code: 51ms)
+ GET /support 200 in 51ms (next.js: 3ms, application-code: 48ms)
+ GET /wishlist 200 in 35ms (next.js: 1.8ms, application-code: 33ms)
+ GET /cart 200 in 28ms (next.js: 1.8ms, application-code: 26ms)
+ GET /profile 200 in 40ms (next.js: 3ms, application-code: 37ms)
+ GET / 200 in 29ms (next.js: 2ms, application-code: 27ms)
+ GET / 200 in 32ms (next.js: 1.7ms, application-code: 31ms)
+ GET /categories 200 in 26ms (next.js: 1.3ms, application-code: 25ms)
+ GET /product 200 in 55ms (next.js: 3ms, application-code: 53ms)
+ GET /cart 200 in 69ms (next.js: 4ms, application-code: 65ms)
+ GET /wishlist 200 in 27ms (next.js: 4ms, application-code: 23ms)
+ GET /journal 200 in 35ms (next.js: 3ms, application-code: 32ms)
+ GET /support 200 in 33ms (next.js: 1.5ms, application-code: 31ms)
+ GET /profile 200 in 27ms (next.js: 1.6ms, application-code: 25ms)
+ GET / 200 in 26ms (next.js: 2ms, application-code: 24ms)
+ GET / 200 in 128ms (next.js: 5ms, application-code: 123ms)
+ GET / 200 in 37ms (next.js: 2ms, application-code: 35ms)
+ GET / 200 in 46ms (next.js: 2ms, application-code: 44ms)
+ GET / 200 in 52ms (next.js: 1.9ms, application-code: 50ms)
+ GET /categories 200 in 35ms (next.js: 4ms, application-code: 31ms)
+ GET /product 200 in 47ms (next.js: 3ms, application-code: 44ms)
+ GET /cart 200 in 50ms (next.js: 2.0ms, application-code: 48ms)
+ GET /wishlist 200 in 41ms (next.js: 4ms, application-code: 38ms)
+ GET /journal 200 in 44ms (next.js: 4ms, application-code: 40ms)
+ GET /support 200 in 98ms (next.js: 11ms, application-code: 87ms)
+ GET /profile 200 in 65ms (next.js: 6ms, application-code: 60ms)
+ GET / 200 in 45ms (next.js: 2ms, application-code: 43ms)
+ GET /product 200 in 51ms (next.js: 4ms, application-code: 47ms)
+ GET /cart 200 in 80ms (next.js: 6ms, application-code: 74ms)
+ GET /cart 200 in 49ms (next.js: 4ms, application-code: 45ms)
+ GET /product 200 in 72ms (next.js: 4ms, application-code: 68ms)
+ GET /cart 200 in 81ms (next.js: 4ms, application-code: 76ms)
+ GET /cart 200 in 46ms (next.js: 3ms, application-code: 43ms)
+ GET / 200 in 46ms (next.js: 3ms, application-code: 44ms)
+ GET /product 200 in 36ms (next.js: 1.8ms, application-code: 34ms)
+ GET /product 200 in 64ms (next.js: 4ms, application-code: 60ms)
+ GET /wishlist 200 in 94ms (next.js: 5ms, application-code: 89ms)
+ GET /wishlist 200 in 65ms (next.js: 2ms, application-code: 62ms)
+ GET / 200 in 50ms (next.js: 3ms, application-code: 47ms)
+ GET /categories 200 in 49ms (next.js: 2ms, application-code: 46ms)
+ GET /categories 200 in 88ms (next.js: 3ms, application-code: 85ms)
+ GET /cart 200 in 49ms (next.js: 3ms, application-code: 47ms)
+ GET / 200 in 49ms (next.js: 1.7ms, application-code: 47ms)
+ GET /categories 200 in 52ms (next.js: 4ms, application-code: 48ms)
+ GET / 200 in 87ms (next.js: 5ms, application-code: 82ms)
+ GET /categories 200 in 93ms (next.js: 4ms, application-code: 89ms)
+ GET /product 200 in 82ms (next.js: 3ms, application-code: 79ms)
+ GET /journal 200 in 97ms (next.js: 5ms, application-code: 92ms)
+ GET /support 200 in 108ms (next.js: 5ms, application-code: 103ms)
+ GET /wishlist 200 in 67ms (next.js: 4ms, application-code: 63ms)
+ GET /cart 200 in 48ms (next.js: 4ms, application-code: 44ms)
+ GET /profile 200 in 68ms (next.js: 3ms, application-code: 65ms)
+ GET / 200 in 73ms (next.js: 4ms, application-code: 68ms)
+ GET / 200 in 53ms (next.js: 2ms, application-code: 51ms)
+ GET /categories 200 in 44ms (next.js: 2ms, application-code: 42ms)
+ GET /product 200 in 78ms (next.js: 3ms, application-code: 74ms)
+ GET /cart 200 in 87ms (next.js: 4ms, application-code: 84ms)
+ GET /wishlist 200 in 53ms (next.js: 5ms, application-code: 48ms)
+ GET /journal 200 in 83ms (next.js: 4ms, application-code: 79ms)
+ GET /support 200 in 50ms (next.js: 3ms, application-code: 47ms)
+ GET /profile 200 in 55ms (next.js: 5ms, application-code: 51ms)
+ GET / 200 in 54ms (next.js: 3ms, application-code: 52ms)
+ GET / 200 in 53ms (next.js: 3ms, application-code: 50ms)
+ GET / 200 in 51ms (next.js: 1.6ms, application-code: 50ms)
+ GET / 200 in 57ms (next.js: 3ms, application-code: 54ms)
+ GET / 200 in 44ms (next.js: 3ms, application-code: 41ms)
+ GET /categories 200 in 44ms (next.js: 4ms, application-code: 39ms)
+ GET /product 200 in 66ms (next.js: 6ms, application-code: 61ms)
+ GET /cart 200 in 90ms (next.js: 5ms, application-code: 84ms)
+ GET /wishlist 200 in 82ms (next.js: 4ms, application-code: 78ms)
+ GET /journal 200 in 74ms (next.js: 6ms, application-code: 68ms)
+ GET /support 200 in 74ms (next.js: 5ms, application-code: 68ms)
+ GET /profile 200 in 67ms (next.js: 6ms, application-code: 61ms)
+ GET / 200 in 44ms (next.js: 3ms, application-code: 41ms)
+ GET /product 200 in 38ms (next.js: 2ms, application-code: 36ms)
+ GET /cart 200 in 73ms (next.js: 3ms, application-code: 70ms)
+ GET /cart 200 in 60ms (next.js: 3ms, application-code: 57ms)
+ GET /product 200 in 107ms (next.js: 5ms, application-code: 102ms)
+ GET /cart 200 in 50ms (next.js: 3ms, application-code: 48ms)
+ GET / 200 in 33ms (next.js: 3ms, application-code: 30ms)
+ GET /product 200 in 98ms (next.js: 5ms, application-code: 93ms)
+ GET /product 200 in 110ms (next.js: 3ms, application-code: 107ms)
+ GET /wishlist 200 in 74ms (next.js: 4ms, application-code: 71ms)
+ GET /wishlist 200 in 65ms (next.js: 4ms, application-code: 61ms)
+ GET / 200 in 115ms (next.js: 5ms, application-code: 110ms)
+ GET /categories 200 in 129ms (next.js: 4ms, application-code: 126ms)
+ GET /categories 200 in 151ms (next.js: 6ms, application-code: 145ms)
+ GET /cart 200 in 132ms (next.js: 7ms, application-code: 125ms)
+ GET /cart 200 in 68ms (next.js: 5ms, application-code: 63ms)
+ GET / 200 in 102ms (next.js: 5ms, application-code: 97ms)
+ GET /categories 200 in 96ms (next.js: 3ms, application-code: 93ms)
+ GET /cart 200 in 63ms (next.js: 6ms, application-code: 57ms)
+ GET /cart 200 in 65ms (next.js: 5ms, application-code: 60ms)
+ GET / 200 in 76ms (next.js: 5ms, application-code: 71ms)
+ GET /cart 200 in 59ms (next.js: 5ms, application-code: 54ms)
+✓ Compiled in 560ms
+✓ Compiled in 196ms
+ GET /cart 200 in 129ms (next.js: 38ms, application-code: 91ms)
+ GET /cart 200 in 144ms (next.js: 20ms, application-code: 123ms)
+ GET /cart 200 in 69ms (next.js: 5ms, application-code: 64ms)
+ GET /cart 200 in 68ms (next.js: 18ms, application-code: 50ms)
+ GET / 200 in 118ms (next.js: 7ms, application-code: 112ms)
+ GET / 200 in 42ms (next.js: 1.9ms, application-code: 40ms)
+ GET / 200 in 70ms (next.js: 2ms, application-code: 67ms)
+ GET / 200 in 47ms (next.js: 2ms, application-code: 45ms)
+ GET / 200 in 42ms (next.js: 2ms, application-code: 40ms)
+ GET / 200 in 47ms (next.js: 3ms, application-code: 44ms)
+ GET / 200 in 59ms (next.js: 4ms, application-code: 55ms)
+ GET /categories 200 in 96ms (next.js: 8ms, application-code: 89ms)
+ GET /product 200 in 107ms (next.js: 9ms, application-code: 98ms)
+ GET /cart 200 in 103ms (next.js: 5ms, application-code: 98ms)
+ GET /wishlist 200 in 98ms (next.js: 6ms, application-code: 92ms)
+ GET /journal 200 in 143ms (next.js: 7ms, application-code: 136ms)
+ GET /support 200 in 117ms (next.js: 8ms, application-code: 109ms)
+ GET /profile 200 in 125ms (next.js: 7ms, application-code: 118ms)
+ GET / 200 in 113ms (next.js: 6ms, application-code: 108ms)
+ GET /product 200 in 109ms (next.js: 7ms, application-code: 102ms)
+ GET /cart 200 in 124ms (next.js: 6ms, application-code: 118ms)
+ GET /cart 200 in 70ms (next.js: 4ms, application-code: 67ms)
+ GET /product 200 in 42ms (next.js: 3ms, application-code: 39ms)
+ GET /cart 200 in 67ms (next.js: 8ms, application-code: 59ms)
+ GET / 200 in 82ms (next.js: 3ms, application-code: 79ms)
+ GET /product 200 in 98ms (next.js: 4ms, application-code: 94ms)
+ GET /product 200 in 71ms (next.js: 5ms, application-code: 66ms)
+ GET /wishlist 200 in 64ms (next.js: 4ms, application-code: 60ms)
+ GET /wishlist 200 in 69ms (next.js: 4ms, application-code: 65ms)
+ GET / 200 in 63ms (next.js: 3ms, application-code: 60ms)
+ GET /categories 200 in 57ms (next.js: 2.0ms, application-code: 55ms)
+ GET /categories 200 in 122ms (next.js: 4ms, application-code: 118ms)
+ GET /cart 200 in 75ms (next.js: 4ms, application-code: 71ms)
+ GET / 200 in 69ms (next.js: 3ms, application-code: 66ms)
+ GET /categories 200 in 46ms (next.js: 3ms, application-code: 42ms)
+ GET / 200 in 42ms (next.js: 2ms, application-code: 39ms)
+ GET /categories 200 in 50ms (next.js: 3ms, application-code: 47ms)
+ GET /product 200 in 55ms (next.js: 1.8ms, application-code: 53ms)
+ GET /journal 200 in 98ms (next.js: 3ms, application-code: 95ms)
+ GET /support 200 in 59ms (next.js: 3ms, application-code: 56ms)
+ GET /wishlist 200 in 56ms (next.js: 2ms, application-code: 54ms)
+ GET /cart 200 in 49ms (next.js: 3ms, application-code: 46ms)
+ GET /profile 200 in 63ms (next.js: 4ms, application-code: 58ms)
+ GET / 200 in 46ms (next.js: 3ms, application-code: 43ms)
+ GET / 200 in 55ms (next.js: 5ms, application-code: 50ms)
+ GET /categories 200 in 45ms (next.js: 5ms, application-code: 40ms)
+ GET /product 200 in 92ms (next.js: 4ms, application-code: 88ms)
+ GET /cart 200 in 91ms (next.js: 5ms, application-code: 86ms)
+ GET /wishlist 200 in 49ms (next.js: 5ms, application-code: 44ms)
+ GET /journal 200 in 44ms (next.js: 4ms, application-code: 40ms)
+ GET /support 200 in 55ms (next.js: 4ms, application-code: 51ms)
+ GET /profile 200 in 112ms (next.js: 4ms, application-code: 108ms)
+ GET / 200 in 43ms (next.js: 3ms, application-code: 40ms)
+ GET / 200 in 50ms (next.js: 3ms, application-code: 47ms)
+ GET / 200 in 43ms (next.js: 2ms, application-code: 41ms)
+ GET / 200 in 46ms (next.js: 3ms, application-code: 43ms)
+ GET / 200 in 40ms (next.js: 2ms, application-code: 38ms)
+ GET /categories 200 in 34ms (next.js: 5ms, application-code: 29ms)
+ GET /product 200 in 39ms (next.js: 3ms, application-code: 36ms)
+ GET /cart 200 in 33ms (next.js: 2ms, application-code: 31ms)
+ GET /wishlist 200 in 65ms (next.js: 4ms, application-code: 61ms)
+ GET /journal 200 in 73ms (next.js: 4ms, application-code: 69ms)
+ GET /support 200 in 84ms (next.js: 5ms, application-code: 79ms)
+ GET /profile 200 in 71ms (next.js: 4ms, application-code: 67ms)
+ GET / 200 in 90ms (next.js: 4ms, application-code: 86ms)
+ GET /product 200 in 100ms (next.js: 4ms, application-code: 96ms)
+ GET /cart 200 in 131ms (next.js: 11ms, application-code: 121ms)
+ GET /cart 200 in 62ms (next.js: 4ms, application-code: 58ms)
+ GET /product 200 in 102ms (next.js: 2ms, application-code: 99ms)
+ GET /cart 200 in 80ms (next.js: 1.6ms, application-code: 78ms)
+ GET / 200 in 46ms (next.js: 1.9ms, application-code: 44ms)
+ GET /product 200 in 43ms (next.js: 2ms, application-code: 41ms)
+ GET /product 200 in 47ms (next.js: 3ms, application-code: 44ms)
+ GET /wishlist 200 in 79ms (next.js: 4ms, application-code: 75ms)
+ GET /wishlist 200 in 30ms (next.js: 2ms, application-code: 28ms)
+ GET / 200 in 73ms (next.js: 3ms, application-code: 70ms)
+ GET /categories 200 in 62ms (next.js: 2ms, application-code: 59ms)
+ GET /categories 200 in 74ms (next.js: 4ms, application-code: 70ms)
+ GET /cart 200 in 55ms (next.js: 5ms, application-code: 50ms)
+ GET / 200 in 39ms (next.js: 1.5ms, application-code: 37ms)
+ GET /categories 200 in 50ms (next.js: 3ms, application-code: 47ms)
+ GET / 200 in 38ms (next.js: 1.7ms, application-code: 36ms)
+ GET /categories 200 in 42ms (next.js: 3ms, application-code: 39ms)
+ GET /product 200 in 39ms (next.js: 1.9ms, application-code: 37ms)
+ GET /journal 200 in 51ms (next.js: 4ms, application-code: 47ms)
+ GET /support 200 in 72ms (next.js: 3ms, application-code: 70ms)
+ GET /wishlist 200 in 45ms (next.js: 3ms, application-code: 42ms)
+ GET /cart 200 in 60ms (next.js: 3ms, application-code: 57ms)
+ GET /profile 200 in 58ms (next.js: 5ms, application-code: 53ms)
+ GET / 200 in 46ms (next.js: 2ms, application-code: 44ms)
+ GET / 200 in 73ms (next.js: 4ms, application-code: 69ms)
+ GET /categories 200 in 60ms (next.js: 3ms, application-code: 58ms)
+ GET /product 200 in 82ms (next.js: 4ms, application-code: 78ms)
+ GET /cart 200 in 72ms (next.js: 4ms, application-code: 67ms)
+ GET /wishlist 200 in 52ms (next.js: 3ms, application-code: 49ms)
+ GET /journal 200 in 109ms (next.js: 4ms, application-code: 105ms)
+ GET /support 200 in 42ms (next.js: 3ms, application-code: 39ms)
+ GET /profile 200 in 52ms (next.js: 4ms, application-code: 47ms)
+ GET / 200 in 46ms (next.js: 2ms, application-code: 44ms)
+ GET / 200 in 47ms (next.js: 2ms, application-code: 45ms)
+ GET / 200 in 43ms (next.js: 1.8ms, application-code: 41ms)
+ GET / 200 in 39ms (next.js: 1.8ms, application-code: 37ms)
+ GET / 200 in 68ms (next.js: 3ms, application-code: 65ms)
+ GET /categories 200 in 47ms (next.js: 4ms, application-code: 44ms)
+ GET /product 200 in 80ms (next.js: 6ms, application-code: 75ms)
+ GET /cart 200 in 90ms (next.js: 4ms, application-code: 86ms)
+ GET /wishlist 200 in 104ms (next.js: 4ms, application-code: 101ms)
+ GET /journal 200 in 98ms (next.js: 8ms, application-code: 90ms)
+ GET /support 200 in 64ms (next.js: 4ms, application-code: 60ms)
+ GET /profile 200 in 74ms (next.js: 4ms, application-code: 70ms)
+ GET / 200 in 65ms (next.js: 4ms, application-code: 61ms)
+ GET /product 200 in 55ms (next.js: 4ms, application-code: 51ms)
+ GET /cart 200 in 102ms (next.js: 6ms, application-code: 96ms)
+ GET /cart 200 in 57ms (next.js: 4ms, application-code: 53ms)
+ GET /product 200 in 55ms (next.js: 3ms, application-code: 52ms)
+ GET /cart 200 in 75ms (next.js: 6ms, application-code: 69ms)
+ GET / 200 in 48ms (next.js: 2ms, application-code: 45ms)
+ GET /product 200 in 44ms (next.js: 2ms, application-code: 42ms)
+ GET /product 200 in 94ms (next.js: 7ms, application-code: 87ms)
+ GET /wishlist 200 in 41ms (next.js: 3ms, application-code: 38ms)
+ GET /wishlist 200 in 60ms (next.js: 3ms, application-code: 57ms)
+ GET / 200 in 61ms (next.js: 4ms, application-code: 57ms)
+ GET /categories 200 in 56ms (next.js: 1.7ms, application-code: 55ms)
+ GET /categories 200 in 91ms (next.js: 3ms, application-code: 88ms)
+ GET /cart 200 in 84ms (next.js: 4ms, application-code: 80ms)
+ GET / 200 in 55ms (next.js: 2ms, application-code: 53ms)
+ GET /categories 200 in 41ms (next.js: 2ms, application-code: 39ms)
+ GET / 200 in 93ms (next.js: 4ms, application-code: 89ms)
+ GET /categories 200 in 65ms (next.js: 3ms, application-code: 61ms)
+ GET /product 200 in 49ms (next.js: 2ms, application-code: 47ms)
+ GET /journal 200 in 52ms (next.js: 1.8ms, application-code: 51ms)
+ GET /support 200 in 73ms (next.js: 4ms, application-code: 69ms)
+ GET /wishlist 200 in 60ms (next.js: 3ms, application-code: 57ms)
+ GET /cart 200 in 49ms (next.js: 3ms, application-code: 46ms)
+ GET /profile 200 in 60ms (next.js: 3ms, application-code: 57ms)
+ GET / 200 in 45ms (next.js: 2ms, application-code: 43ms)
+ GET / 200 in 57ms (next.js: 3ms, application-code: 55ms)
+ GET /categories 200 in 43ms (next.js: 3ms, application-code: 41ms)
+ GET /product 200 in 51ms (next.js: 4ms, application-code: 47ms)
+ GET /cart 200 in 39ms (next.js: 3ms, application-code: 37ms)
+ GET /wishlist 200 in 67ms (next.js: 5ms, application-code: 62ms)
+ GET /journal 200 in 77ms (next.js: 4ms, application-code: 73ms)
+ GET /support 200 in 77ms (next.js: 3ms, application-code: 73ms)
+ GET /profile 200 in 74ms (next.js: 4ms, application-code: 70ms)
+ GET / 200 in 36ms (next.js: 2ms, application-code: 34ms)
+ GET / 200 in 48ms (next.js: 2ms, application-code: 46ms)
+ GET / 200 in 84ms (next.js: 3ms, application-code: 81ms)
+ GET / 200 in 48ms (next.js: 3ms, application-code: 45ms)
+ GET / 200 in 59ms (next.js: 3ms, application-code: 56ms)
+ GET /categories 200 in 52ms (next.js: 5ms, application-code: 47ms)
+ GET /product 200 in 61ms (next.js: 6ms, application-code: 55ms)
+ GET /cart 200 in 79ms (next.js: 4ms, application-code: 75ms)
+ GET /wishlist 200 in 54ms (next.js: 3ms, application-code: 51ms)
+ GET /journal 200 in 35ms (next.js: 2ms, application-code: 32ms)
+ GET /support 200 in 42ms (next.js: 4ms, application-code: 38ms)
+ GET /profile 200 in 57ms (next.js: 4ms, application-code: 53ms)
+ GET / 200 in 65ms (next.js: 4ms, application-code: 61ms)
+ GET /product 200 in 49ms (next.js: 2ms, application-code: 47ms)
+ GET /cart 200 in 69ms (next.js: 5ms, application-code: 64ms)
+ GET /cart 200 in 35ms (next.js: 3ms, application-code: 33ms)
+ GET /product 200 in 81ms (next.js: 4ms, application-code: 77ms)
+ GET /cart 200 in 63ms (next.js: 4ms, application-code: 59ms)
+ GET / 200 in 41ms (next.js: 1.6ms, application-code: 39ms)
+ GET / 200 in 50ms (next.js: 2ms, application-code: 48ms)
+ GET / 200 in 39ms (next.js: 2ms, application-code: 37ms)
+ GET /categories 200 in 52ms (next.js: 2ms, application-code: 50ms)
+ GET /categories 200 in 45ms (next.js: 3ms, application-code: 42ms)
+ GET /cart 200 in 44ms (next.js: 3ms, application-code: 41ms)
+ GET / 200 in 68ms (next.js: 3ms, application-code: 65ms)
+ GET /categories 200 in 56ms (next.js: 4ms, application-code: 52ms)
+ GET / 200 in 41ms (next.js: 1.9ms, application-code: 39ms)
+ GET /categories 200 in 65ms (next.js: 3ms, application-code: 61ms)
+ GET /product 200 in 67ms (next.js: 3ms, application-code: 64ms)
+ GET /journal 200 in 71ms (next.js: 3ms, application-code: 68ms)
+ GET /support 200 in 47ms (next.js: 3ms, application-code: 44ms)
+ GET /wishlist 200 in 76ms (next.js: 3ms, application-code: 73ms)
+ GET /cart 200 in 67ms (next.js: 4ms, application-code: 64ms)
+ GET /profile 200 in 75ms (next.js: 5ms, application-code: 70ms)
+ GET / 200 in 36ms (next.js: 3ms, application-code: 33ms)
+ GET / 200 in 34ms (next.js: 2ms, application-code: 32ms)
+ GET /categories 200 in 47ms (next.js: 3ms, application-code: 44ms)
+ GET /product 200 in 52ms (next.js: 3ms, application-code: 49ms)
+ GET /cart 200 in 37ms (next.js: 4ms, application-code: 33ms)
+ GET /wishlist 200 in 46ms (next.js: 2ms, application-code: 43ms)
+ GET /journal 200 in 59ms (next.js: 4ms, application-code: 56ms)
+ GET /support 200 in 49ms (next.js: 4ms, application-code: 45ms)
+ GET /profile 200 in 78ms (next.js: 4ms, application-code: 74ms)
+ GET / 200 in 49ms (next.js: 3ms, application-code: 46ms)
+ GET / 200 in 44ms (next.js: 3ms, application-code: 41ms)
+ GET / 200 in 50ms (next.js: 4ms, application-code: 46ms)
+ GET / 200 in 50ms (next.js: 3ms, application-code: 47ms)
+ GET / 200 in 46ms (next.js: 2ms, application-code: 44ms)
+ GET /categories 200 in 25ms (next.js: 5ms, application-code: 20ms)
+ GET /product 200 in 53ms (next.js: 4ms, application-code: 49ms)
+ GET /cart 200 in 84ms (next.js: 4ms, application-code: 80ms)
+ GET /wishlist 200 in 30ms (next.js: 2ms, application-code: 28ms)
+ GET /journal 200 in 40ms (next.js: 3ms, application-code: 37ms)
+ GET /support 200 in 36ms (next.js: 2ms, application-code: 34ms)
+ GET /profile 200 in 47ms (next.js: 3ms, application-code: 43ms)
+ GET / 200 in 53ms (next.js: 4ms, application-code: 49ms)
+ GET /product 200 in 56ms (next.js: 3ms, application-code: 54ms)
+ GET /cart 200 in 37ms (next.js: 3ms, application-code: 34ms)
+ GET /cart 200 in 33ms (next.js: 2ms, application-code: 31ms)
+ GET /product 200 in 80ms (next.js: 2ms, application-code: 78ms)
+ GET /cart 200 in 78ms (next.js: 4ms, application-code: 73ms)
+ GET / 200 in 60ms (next.js: 3ms, application-code: 57ms)
+ GET /product 200 in 43ms (next.js: 4ms, application-code: 39ms)
+ GET /product 200 in 38ms (next.js: 4ms, application-code: 34ms)
+ GET /wishlist 200 in 57ms (next.js: 3ms, application-code: 54ms)
+ GET /wishlist 200 in 37ms (next.js: 2ms, application-code: 34ms)
+ GET / 200 in 43ms (next.js: 1.7ms, application-code: 41ms)
+ GET /categories 200 in 51ms (next.js: 4ms, application-code: 47ms)
+ GET /categories 200 in 52ms (next.js: 3ms, application-code: 48ms)
+ GET /cart 200 in 37ms (next.js: 2ms, application-code: 35ms)
+ GET / 200 in 74ms (next.js: 4ms, application-code: 70ms)
+ GET /categories 200 in 62ms (next.js: 3ms, application-code: 59ms)
+ GET / 200 in 44ms (next.js: 2ms, application-code: 42ms)
+ GET /categories 200 in 36ms (next.js: 1.5ms, application-code: 34ms)
+ GET /product 200 in 39ms (next.js: 2ms, application-code: 37ms)
+ GET /journal 200 in 46ms (next.js: 2ms, application-code: 43ms)
+ GET /support 200 in 54ms (next.js: 2.0ms, application-code: 52ms)
+ GET /wishlist 200 in 52ms (next.js: 3ms, application-code: 49ms)
+ GET /cart 200 in 84ms (next.js: 2ms, application-code: 82ms)
+ GET /profile 200 in 66ms (next.js: 4ms, application-code: 61ms)
+ GET / 200 in 67ms (next.js: 3ms, application-code: 63ms)
+ GET / 200 in 49ms (next.js: 3ms, application-code: 46ms)
+ GET /categories 200 in 50ms (next.js: 3ms, application-code: 47ms)
+ GET /product 200 in 92ms (next.js: 4ms, application-code: 87ms)
+ GET /cart 200 in 38ms (next.js: 2ms, application-code: 36ms)
+ GET /wishlist 200 in 37ms (next.js: 2ms, application-code: 35ms)
+ GET /journal 200 in 69ms (next.js: 3ms, application-code: 65ms)
+ GET /support 200 in 90ms (next.js: 4ms, application-code: 86ms)
+ GET /profile 200 in 46ms (next.js: 3ms, application-code: 42ms)
+ GET / 200 in 48ms (next.js: 3ms, application-code: 45ms)
+ GET / 200 in 56ms (next.js: 3ms, application-code: 52ms)
+ GET / 200 in 43ms (next.js: 3ms, application-code: 39ms)
+ GET /cart 200 in 53ms (next.js: 3ms, application-code: 50ms)
+ GET / 200 in 49ms (next.js: 2ms, application-code: 47ms)
+ GET /product 200 in 59ms (next.js: 4ms, application-code: 55ms)
+ GET /product 200 in 134ms (next.js: 3ms, application-code: 131ms)
+ GET /wishlist 200 in 45ms (next.js: 2ms, application-code: 43ms)
+ GET /wishlist 200 in 72ms (next.js: 3ms, application-code: 69ms)
+ GET / 200 in 23ms (next.js: 2ms, application-code: 20ms)
+ GET /categories 200 in 53ms (next.js: 4ms, application-code: 49ms)
+ GET / 200 in 42ms (next.js: 4ms, application-code: 39ms)
+ GET / 200 in 46ms (next.js: 2ms, application-code: 44ms)
+ GET / 200 in 52ms (next.js: 3ms, application-code: 50ms)
+ GET /cart 200 in 49ms (next.js: 4ms, application-code: 45ms)
+ GET /product 200 in 45ms (next.js: 3ms, application-code: 42ms)
+ GET /cart 200 in 52ms (next.js: 4ms, application-code: 48ms)
+ GET /checkout 200 in 80ms (next.js: 21ms, application-code: 60ms)
+ POST /api/checkout 503 in 162ms (next.js: 96ms, application-code: 66ms)
+ GET / 200 in 51ms (next.js: 3ms, application-code: 48ms)
+ GET / 200 in 51ms (next.js: 2ms, application-code: 49ms)
+ GET / 200 in 75ms (next.js: 3ms, application-code: 72ms)
+ GET /cart 200 in 48ms (next.js: 3ms, application-code: 45ms)
+ GET /product 200 in 35ms (next.js: 3ms, application-code: 32ms)
+ GET /cart 200 in 81ms (next.js: 4ms, application-code: 76ms)
+ GET /checkout 200 in 73ms (next.js: 5ms, application-code: 67ms)
+ POST /api/checkout 503 in 36ms (next.js: 5ms, application-code: 31ms)
+ GET / 200 in 75ms (next.js: 8ms, application-code: 67ms)
+ GET / 200 in 43ms (next.js: 4ms, application-code: 39ms)
+ GET / 200 in 100ms (next.js: 4ms, application-code: 96ms)
+ GET / 200 in 71ms (next.js: 3ms, application-code: 68ms)
+ GET / 200 in 55ms (next.js: 3ms, application-code: 52ms)
+ GET / 200 in 40ms (next.js: 3ms, application-code: 37ms)
+ GET / 200 in 115ms (next.js: 4ms, application-code: 111ms)
+ GET /categories 200 in 68ms (next.js: 5ms, application-code: 63ms)
+ GET /product 200 in 78ms (next.js: 4ms, application-code: 74ms)
+ GET /cart 200 in 75ms (next.js: 5ms, application-code: 70ms)
+ GET /wishlist 200 in 45ms (next.js: 4ms, application-code: 41ms)
+ GET /journal 200 in 122ms (next.js: 7ms, application-code: 115ms)
+ GET /support 200 in 66ms (next.js: 5ms, application-code: 61ms)
+ GET /profile 200 in 71ms (next.js: 6ms, application-code: 65ms)
+ GET / 200 in 56ms (next.js: 3ms, application-code: 53ms)
+ GET /product 200 in 38ms (next.js: 3ms, application-code: 35ms)
+ GET /cart 200 in 100ms (next.js: 5ms, application-code: 95ms)
+ GET /cart 200 in 86ms (next.js: 7ms, application-code: 79ms)
+ GET /product 200 in 88ms (next.js: 5ms, application-code: 83ms)
+ GET /cart 200 in 84ms (next.js: 6ms, application-code: 78ms)
+ GET / 200 in 61ms (next.js: 4ms, application-code: 57ms)
+ GET /cart 200 in 45ms (next.js: 2ms, application-code: 43ms)
+ GET /product 200 in 67ms (next.js: 4ms, application-code: 63ms)
+ GET /cart 200 in 87ms (next.js: 3ms, application-code: 84ms)
+ GET /checkout 200 in 57ms (next.js: 6ms, application-code: 51ms)
+ POST /api/checkout 503 in 40ms (next.js: 3ms, application-code: 37ms)
+ GET / 200 in 72ms (next.js: 4ms, application-code: 68ms)
+ GET /product 200 in 56ms (next.js: 3ms, application-code: 53ms)
+ GET /product 200 in 130ms (next.js: 6ms, application-code: 124ms)
+ GET /wishlist 200 in 98ms (next.js: 4ms, application-code: 94ms)
+ GET /wishlist 200 in 34ms (next.js: 2.0ms, application-code: 32ms)
+ GET / 200 in 55ms (next.js: 3ms, application-code: 52ms)
+ GET /categories 200 in 92ms (next.js: 4ms, application-code: 88ms)
+ GET /categories 200 in 64ms (next.js: 3ms, application-code: 61ms)
+ GET /cart 200 in 70ms (next.js: 4ms, application-code: 67ms)
+ GET / 200 in 35ms (next.js: 1.8ms, application-code: 33ms)
+ GET /categories 200 in 68ms (next.js: 4ms, application-code: 64ms)
+ GET / 200 in 82ms (next.js: 4ms, application-code: 78ms)
+ GET /categories 200 in 96ms (next.js: 4ms, application-code: 92ms)
+ GET /product 200 in 90ms (next.js: 4ms, application-code: 86ms)
+ GET /journal 200 in 94ms (next.js: 4ms, application-code: 89ms)
+ GET /support 200 in 114ms (next.js: 4ms, application-code: 110ms)
+ GET /wishlist 200 in 68ms (next.js: 3ms, application-code: 64ms)
+ GET /cart 200 in 84ms (next.js: 4ms, application-code: 80ms)
+ GET /profile 200 in 77ms (next.js: 4ms, application-code: 72ms)
+ GET / 200 in 69ms (next.js: 3ms, application-code: 66ms)
+ GET / 200 in 53ms (next.js: 2ms, application-code: 51ms)
+ GET /categories 200 in 36ms (next.js: 2.0ms, application-code: 34ms)
+ GET /product 200 in 73ms (next.js: 3ms, application-code: 71ms)
+ GET /cart 200 in 58ms (next.js: 5ms, application-code: 54ms)
+ GET /wishlist 200 in 94ms (next.js: 4ms, application-code: 90ms)
+ GET /journal 200 in 87ms (next.js: 4ms, application-code: 83ms)
+ GET /support 200 in 51ms (next.js: 5ms, application-code: 46ms)
+ GET /profile 200 in 83ms (next.js: 4ms, application-code: 79ms)
+ GET / 200 in 55ms (next.js: 3ms, application-code: 52ms)
+ GET / 200 in 54ms (next.js: 4ms, application-code: 50ms)
+ GET / 200 in 71ms (next.js: 3ms, application-code: 68ms)
+ GET / 200 in 59ms (next.js: 4ms, application-code: 55ms)
+ GET / 200 in 45ms (next.js: 1.7ms, application-code: 44ms)
+ GET /categories 200 in 36ms (next.js: 5ms, application-code: 31ms)
+ GET /product 200 in 41ms (next.js: 4ms, application-code: 37ms)
+ GET /cart 200 in 43ms (next.js: 3ms, application-code: 41ms)
+ GET /wishlist 200 in 52ms (next.js: 4ms, application-code: 49ms)
+ GET /journal 200 in 47ms (next.js: 3ms, application-code: 44ms)
+ GET /support 200 in 90ms (next.js: 5ms, application-code: 85ms)
+ GET /profile 200 in 73ms (next.js: 4ms, application-code: 70ms)
+ GET / 200 in 107ms (next.js: 4ms, application-code: 103ms)
+ GET /product 200 in 73ms (next.js: 3ms, application-code: 70ms)
+ GET /cart 200 in 126ms (next.js: 4ms, application-code: 122ms)
+ GET /cart 200 in 75ms (next.js: 5ms, application-code: 70ms)
+ GET /product 200 in 61ms (next.js: 4ms, application-code: 57ms)
+ GET /cart 200 in 77ms (next.js: 5ms, application-code: 72ms)
+ GET / 200 in 85ms (next.js: 4ms, application-code: 81ms)
+ GET /cart 200 in 39ms (next.js: 3ms, application-code: 36ms)
+ GET /product 200 in 77ms (next.js: 4ms, application-code: 73ms)
+ GET /cart 200 in 73ms (next.js: 7ms, application-code: 66ms)
+ GET /checkout 200 in 44ms (next.js: 3ms, application-code: 41ms)
+ POST /api/checkout 503 in 59ms (next.js: 2ms, application-code: 57ms)
+ GET / 200 in 64ms (next.js: 2ms, application-code: 62ms)
+ GET /product 200 in 50ms (next.js: 3ms, application-code: 47ms)
+ GET /product 200 in 78ms (next.js: 6ms, application-code: 72ms)
+ GET /wishlist 200 in 72ms (next.js: 2ms, application-code: 70ms)
+ GET /wishlist 200 in 38ms (next.js: 2.0ms, application-code: 36ms)
+ GET / 200 in 34ms (next.js: 2ms, application-code: 32ms)
+ GET /categories 200 in 53ms (next.js: 1.9ms, application-code: 51ms)
+ GET /categories 200 in 52ms (next.js: 3ms, application-code: 49ms)
+ GET /cart 200 in 61ms (next.js: 4ms, application-code: 56ms)
+ GET / 200 in 55ms (next.js: 3ms, application-code: 51ms)
+ GET /categories 200 in 81ms (next.js: 3ms, application-code: 78ms)
+ GET / 200 in 30ms (next.js: 1.8ms, application-code: 28ms)
+ GET /categories 200 in 38ms (next.js: 3ms, application-code: 35ms)
+ GET /product 200 in 41ms (next.js: 1.9ms, application-code: 39ms)
+ GET /journal 200 in 51ms (next.js: 3ms, application-code: 48ms)
+ GET /support 200 in 55ms (next.js: 3ms, application-code: 53ms)
+ GET /wishlist 200 in 32ms (next.js: 1.7ms, application-code: 30ms)
+ GET /cart 200 in 36ms (next.js: 1.6ms, application-code: 35ms)
+ GET /profile 200 in 34ms (next.js: 1.9ms, application-code: 32ms)
+ GET / 200 in 49ms (next.js: 3ms, application-code: 46ms)
+ GET / 200 in 55ms (next.js: 2ms, application-code: 53ms)
+ GET /categories 200 in 42ms (next.js: 2.0ms, application-code: 40ms)
+ GET /product 200 in 54ms (next.js: 7ms, application-code: 48ms)
+ GET /cart 200 in 53ms (next.js: 6ms, application-code: 47ms)
+ GET /wishlist 200 in 59ms (next.js: 1.9ms, application-code: 57ms)
+ GET /journal 200 in 80ms (next.js: 4ms, application-code: 76ms)
+ GET /support 200 in 76ms (next.js: 3ms, application-code: 73ms)
+ GET /profile 200 in 34ms (next.js: 4ms, application-code: 30ms)
+ GET / 200 in 50ms (next.js: 3ms, application-code: 48ms)
+ GET / 200 in 126ms (next.js: 4ms, application-code: 122ms)
+ GET / 200 in 52ms (next.js: 4ms, application-code: 48ms)
+ GET / 200 in 113ms (next.js: 5ms, application-code: 108ms)
+ GET /categories 200 in 78ms (next.js: 6ms, application-code: 72ms)
+ GET / 200 in 120ms (next.js: 4ms, application-code: 116ms)
+ GET / 200 in 139ms (next.js: 5ms, application-code: 134ms)
+ GET /categories 200 in 80ms (next.js: 6ms, application-code: 74ms)
+ GET /product 200 in 97ms (next.js: 5ms, application-code: 92ms)
+ GET /cart 200 in 156ms (next.js: 17ms, application-code: 139ms)
+ GET /wishlist 200 in 91ms (next.js: 5ms, application-code: 86ms)
+ GET /journal 200 in 90ms (next.js: 10ms, application-code: 79ms)
+ GET /support 200 in 120ms (next.js: 6ms, application-code: 114ms)
+ GET /profile 200 in 118ms (next.js: 6ms, application-code: 112ms)
+ GET /cart 200 in 67ms (next.js: 5ms, application-code: 62ms)
+ GET / 200 in 120ms (next.js: 5ms, application-code: 115ms)
+ GET /product 200 in 133ms (next.js: 4ms, application-code: 129ms)
+ GET /cart 200 in 112ms (next.js: 5ms, application-code: 107ms)
+ GET /cart 200 in 93ms (next.js: 5ms, application-code: 88ms)
+ GET /product 200 in 102ms (next.js: 4ms, application-code: 98ms)
+ GET /cart 200 in 130ms (next.js: 8ms, application-code: 122ms)
+ GET / 200 in 106ms (next.js: 4ms, application-code: 102ms)
+ GET /cart 200 in 50ms (next.js: 3ms, application-code: 47ms)
+ GET /product 200 in 52ms (next.js: 3ms, application-code: 49ms)
+ GET /cart 200 in 76ms (next.js: 4ms, application-code: 72ms)
+ GET /checkout 200 in 39ms (next.js: 8ms, application-code: 31ms)
+ POST /api/checkout 503 in 28ms (next.js: 1.7ms, application-code: 26ms)
+ GET / 200 in 35ms (next.js: 3ms, application-code: 32ms)
+ GET /product 200 in 60ms (next.js: 2ms, application-code: 58ms)
+ GET /product 200 in 77ms (next.js: 5ms, application-code: 72ms)
+ GET /wishlist 200 in 93ms (next.js: 5ms, application-code: 88ms)
+ GET /wishlist 200 in 54ms (next.js: 4ms, application-code: 50ms)
+ GET / 200 in 64ms (next.js: 3ms, application-code: 61ms)
+ GET /categories 200 in 84ms (next.js: 4ms, application-code: 80ms)
+ GET /categories 200 in 148ms (next.js: 6ms, application-code: 142ms)
+ GET /cart 200 in 198ms (next.js: 6ms, application-code: 192ms)
+ GET / 200 in 38ms (next.js: 3ms, application-code: 35ms)
+ GET /categories 200 in 55ms (next.js: 4ms, application-code: 52ms)
+ GET / 200 in 93ms (next.js: 5ms, application-code: 88ms)
+ GET /categories 200 in 86ms (next.js: 5ms, application-code: 81ms)
+ GET /product 200 in 93ms (next.js: 4ms, application-code: 89ms)
+ GET /journal 200 in 89ms (next.js: 5ms, application-code: 84ms)
+ GET /support 200 in 119ms (next.js: 4ms, application-code: 115ms)
+ GET /wishlist 200 in 45ms (next.js: 4ms, application-code: 41ms)
+ GET /cart 200 in 76ms (next.js: 3ms, application-code: 72ms)
+ GET /profile 200 in 72ms (next.js: 5ms, application-code: 68ms)
+ GET / 200 in 44ms (next.js: 3ms, application-code: 41ms)
+ GET / 200 in 77ms (next.js: 4ms, application-code: 73ms)
+ GET /categories 200 in 55ms (next.js: 3ms, application-code: 51ms)
+ GET /product 200 in 83ms (next.js: 4ms, application-code: 79ms)
+ GET /cart 200 in 57ms (next.js: 3ms, application-code: 53ms)
+ GET /wishlist 200 in 51ms (next.js: 4ms, application-code: 46ms)
+ GET /journal 200 in 94ms (next.js: 4ms, application-code: 90ms)
+ GET /support 200 in 95ms (next.js: 5ms, application-code: 91ms)
+ GET /profile 200 in 69ms (next.js: 4ms, application-code: 65ms)
+ GET / 200 in 52ms (next.js: 2ms, application-code: 50ms)
+ GET / 200 in 135ms (next.js: 4ms, application-code: 131ms)
+ GET / 200 in 117ms (next.js: 3ms, application-code: 114ms)
+ GET / 200 in 117ms (next.js: 4ms, application-code: 113ms)
+ GET / 200 in 120ms (next.js: 4ms, application-code: 116ms)
+ GET /categories 200 in 74ms (next.js: 7ms, application-code: 67ms)
+ GET /product 200 in 78ms (next.js: 5ms, application-code: 73ms)
+ GET /cart 200 in 100ms (next.js: 3ms, application-code: 97ms)
+ GET /wishlist 200 in 105ms (next.js: 6ms, application-code: 99ms)
+ GET /journal 200 in 90ms (next.js: 6ms, application-code: 84ms)
+ GET /support 200 in 113ms (next.js: 5ms, application-code: 108ms)
+ GET /profile 200 in 114ms (next.js: 4ms, application-code: 109ms)
+ GET / 200 in 95ms (next.js: 3ms, application-code: 92ms)
+ GET /product 200 in 119ms (next.js: 5ms, application-code: 114ms)
+ GET /cart 200 in 115ms (next.js: 6ms, application-code: 109ms)
+ GET /cart 200 in 93ms (next.js: 4ms, application-code: 88ms)
+ GET /product 200 in 123ms (next.js: 5ms, application-code: 118ms)
+ GET /cart 200 in 120ms (next.js: 5ms, application-code: 115ms)
+ GET / 200 in 100ms (next.js: 5ms, application-code: 96ms)
+ GET /cart 200 in 102ms (next.js: 5ms, application-code: 97ms)
+ GET /product 200 in 124ms (next.js: 5ms, application-code: 118ms)
+ GET /cart 200 in 117ms (next.js: 4ms, application-code: 113ms)
+ GET /checkout 200 in 72ms (next.js: 6ms, application-code: 65ms)
+ POST /api/checkout 503 in 80ms (next.js: 5ms, application-code: 74ms)
+ GET / 200 in 96ms (next.js: 4ms, application-code: 92ms)
+ GET /product 200 in 134ms (next.js: 4ms, application-code: 130ms)
+ GET /product 200 in 134ms (next.js: 4ms, application-code: 130ms)
+ GET /wishlist 200 in 96ms (next.js: 4ms, application-code: 92ms)
+ GET /wishlist 200 in 101ms (next.js: 5ms, application-code: 96ms)
+ GET / 200 in 100ms (next.js: 3ms, application-code: 97ms)
+ GET /categories 200 in 110ms (next.js: 4ms, application-code: 106ms)
+ GET /categories 200 in 114ms (next.js: 3ms, application-code: 111ms)
+ GET /cart 200 in 102ms (next.js: 5ms, application-code: 97ms)
+ GET / 200 in 98ms (next.js: 4ms, application-code: 94ms)
+ GET /categories 200 in 99ms (next.js: 4ms, application-code: 95ms)
+ GET / 200 in 129ms (next.js: 4ms, application-code: 125ms)
+ GET /categories 200 in 118ms (next.js: 5ms, application-code: 113ms)
+ GET /product 200 in 116ms (next.js: 4ms, application-code: 111ms)
+ GET /journal 200 in 146ms (next.js: 5ms, application-code: 141ms)
+ GET /support 200 in 132ms (next.js: 5ms, application-code: 126ms)
+ GET /wishlist 200 in 101ms (next.js: 4ms, application-code: 97ms)
+ GET /cart 200 in 96ms (next.js: 5ms, application-code: 92ms)
+ GET /profile 200 in 99ms (next.js: 4ms, application-code: 94ms)
+ GET / 200 in 109ms (next.js: 5ms, application-code: 104ms)
+ GET / 200 in 101ms (next.js: 3ms, application-code: 98ms)
+ GET /categories 200 in 121ms (next.js: 4ms, application-code: 117ms)
+ GET /product 200 in 113ms (next.js: 4ms, application-code: 110ms)
+ GET /cart 200 in 109ms (next.js: 5ms, application-code: 104ms)
+ GET /wishlist 200 in 79ms (next.js: 3ms, application-code: 76ms)
+ GET /journal 200 in 112ms (next.js: 5ms, application-code: 108ms)
+ GET /support 200 in 114ms (next.js: 6ms, application-code: 108ms)
+ GET /profile 200 in 95ms (next.js: 5ms, application-code: 91ms)
+ GET / 200 in 122ms (next.js: 3ms, application-code: 118ms)
+ GET / 200 in 130ms (next.js: 4ms, application-code: 126ms)
+ GET / 200 in 101ms (next.js: 4ms, application-code: 98ms)
+ GET / 200 in 111ms (next.js: 5ms, application-code: 107ms)
+ GET / 200 in 122ms (next.js: 4ms, application-code: 118ms)
+ GET /categories 200 in 85ms (next.js: 5ms, application-code: 80ms)
+ GET /product 200 in 90ms (next.js: 10ms, application-code: 80ms)
+ GET /cart 200 in 121ms (next.js: 5ms, application-code: 116ms)
+ GET /wishlist 200 in 105ms (next.js: 5ms, application-code: 99ms)
+ GET /journal 200 in 96ms (next.js: 6ms, application-code: 90ms)
+ GET /support 200 in 119ms (next.js: 6ms, application-code: 113ms)
+ GET /profile 200 in 119ms (next.js: 5ms, application-code: 114ms)
+ GET / 200 in 102ms (next.js: 4ms, application-code: 97ms)
+ GET /product 200 in 111ms (next.js: 4ms, application-code: 106ms)
+ GET /cart 200 in 102ms (next.js: 4ms, application-code: 98ms)
+ GET /cart 200 in 149ms (next.js: 6ms, application-code: 143ms)
+ GET /product 200 in 129ms (next.js: 5ms, application-code: 124ms)
+ GET /cart 200 in 113ms (next.js: 7ms, application-code: 106ms)
+ GET / 200 in 87ms (next.js: 4ms, application-code: 83ms)
+ GET /cart 200 in 105ms (next.js: 6ms, application-code: 99ms)
+ GET /product 200 in 102ms (next.js: 5ms, application-code: 97ms)
+ GET /cart 200 in 103ms (next.js: 5ms, application-code: 99ms)
+ GET /checkout 200 in 98ms (next.js: 7ms, application-code: 91ms)
+ POST /api/checkout 503 in 99ms (next.js: 7ms, application-code: 92ms)
+ GET / 200 in 111ms (next.js: 4ms, application-code: 107ms)
+ GET /product 200 in 123ms (next.js: 6ms, application-code: 118ms)
+ GET /product 200 in 120ms (next.js: 4ms, application-code: 116ms)
+ GET /wishlist 200 in 106ms (next.js: 4ms, application-code: 102ms)
+ GET /wishlist 200 in 104ms (next.js: 8ms, application-code: 96ms)
+ GET / 200 in 100ms (next.js: 5ms, application-code: 95ms)
+ GET /categories 200 in 104ms (next.js: 4ms, application-code: 100ms)
+ GET /categories 200 in 121ms (next.js: 4ms, application-code: 118ms)
+ GET /cart 200 in 109ms (next.js: 5ms, application-code: 104ms)
+ GET / 200 in 122ms (next.js: 3ms, application-code: 119ms)
+ GET /categories 200 in 104ms (next.js: 3ms, application-code: 100ms)
+ GET / 200 in 112ms (next.js: 4ms, application-code: 108ms)
+ GET /categories 200 in 126ms (next.js: 5ms, application-code: 122ms)
+ GET /product 200 in 116ms (next.js: 4ms, application-code: 112ms)
+ GET /journal 200 in 149ms (next.js: 4ms, application-code: 145ms)
+ GET /support 200 in 129ms (next.js: 4ms, application-code: 124ms)
+ GET /wishlist 200 in 107ms (next.js: 5ms, application-code: 102ms)
+ GET /cart 200 in 90ms (next.js: 4ms, application-code: 86ms)
+ GET /profile 200 in 123ms (next.js: 5ms, application-code: 118ms)
+ GET / 200 in 110ms (next.js: 4ms, application-code: 106ms)
+ GET / 200 in 98ms (next.js: 4ms, application-code: 94ms)
+ GET /categories 200 in 140ms (next.js: 5ms, application-code: 136ms)
+ GET /product 200 in 93ms (next.js: 4ms, application-code: 89ms)
+ GET /cart 200 in 100ms (next.js: 4ms, application-code: 96ms)
+ GET /wishlist 200 in 105ms (next.js: 4ms, application-code: 101ms)
+ GET /journal 200 in 101ms (next.js: 5ms, application-code: 97ms)
+ GET /support 200 in 99ms (next.js: 4ms, application-code: 94ms)
+ GET /profile 200 in 79ms (next.js: 3ms, application-code: 76ms)
+ GET /cart 200 in 34ms (next.js: 3ms, application-code: 31ms)
+⚠ Fast Refresh had to perform a full reload when ./src/components/ShopState.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+⚠ Fast Refresh had to perform a full reload when ./src/components/ShopState.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+✓ Compiled in 202ms
+ GET /cart 200 in 173ms (next.js: 8ms, application-code: 165ms)
+ GET /cart 200 in 152ms (next.js: 3ms, application-code: 150ms)
+⚠ Fast Refresh had to perform a full reload when ./src/components/ShopState.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+⚠ Fast Refresh had to perform a full reload when ./src/components/ShopState.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+✓ Compiled in 565ms
+ GET /cart 200 in 552ms (next.js: 25ms, application-code: 527ms)
+ GET /cart 200 in 488ms (next.js: 8ms, application-code: 480ms)
+ GET /cart 200 in 245ms (next.js: 82ms, application-code: 163ms)
+ GET /cart 200 in 274ms (next.js: 38ms, application-code: 236ms)
+ GET /cart 200 in 59ms (next.js: 14ms, application-code: 45ms)
+ GET /cart 200 in 64ms (next.js: 7ms, application-code: 57ms)
+ GET /checkout 200 in 82ms (next.js: 16ms, application-code: 66ms)
+ GET /checkout 200 in 71ms (next.js: 5ms, application-code: 66ms)
+ GET /categories 200 in 32ms (next.js: 6ms, application-code: 26ms)
+⚠ Fast Refresh had to perform a full reload when ./src/components/ShopState.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+⚠ Fast Refresh had to perform a full reload when ./src/components/ShopState.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+✓ Compiled in 214ms
+ GET /cart 200 in 196ms (next.js: 6ms, application-code: 190ms)
+ GET /categories 200 in 223ms (next.js: 7ms, application-code: 216ms)
+ GET / 200 in 203ms (next.js: 36ms, application-code: 167ms)
+ GET / 200 in 201ms (next.js: 5ms, application-code: 197ms)
+ GET / 200 in 119ms (next.js: 6ms, application-code: 114ms)
+ GET / 200 in 195ms (next.js: 6ms, application-code: 189ms)
+ GET /product 200 in 159ms (next.js: 11ms, application-code: 148ms)
+ GET /cart 200 in 103ms (next.js: 4ms, application-code: 99ms)
+ GET /cart 200 in 112ms (next.js: 5ms, application-code: 107ms)
+ GET /product 200 in 110ms (next.js: 4ms, application-code: 106ms)
+ GET /cart 200 in 128ms (next.js: 4ms, application-code: 124ms)
+ GET / 200 in 110ms (next.js: 5ms, application-code: 106ms)
+ GET /cart 200 in 111ms (next.js: 6ms, application-code: 105ms)
+ GET /product 200 in 122ms (next.js: 5ms, application-code: 117ms)
+ GET /cart 200 in 110ms (next.js: 6ms, application-code: 104ms)
+ GET /checkout 200 in 76ms (next.js: 8ms, application-code: 68ms)
+ GET /cart 200 in 73ms (next.js: 6ms, application-code: 67ms)
+ GET /checkout 200 in 75ms (next.js: 6ms, application-code: 69ms)
+ POST /api/checkout 503 in 85ms (next.js: 11ms, application-code: 75ms)
+ GET / 200 in 106ms (next.js: 4ms, application-code: 102ms)
+ GET /categories 200 in 129ms (next.js: 4ms, application-code: 125ms)
+ GET /categories 200 in 123ms (next.js: 4ms, application-code: 119ms)
+ GET /cart 200 in 124ms (next.js: 5ms, application-code: 119ms)
+ GET / 200 in 101ms (next.js: 4ms, application-code: 97ms)
+ GET /categories 200 in 136ms (next.js: 5ms, application-code: 131ms)
+ GET /cart 200 in 126ms (next.js: 6ms, application-code: 119ms)
+ GET / 200 in 108ms (next.js: 4ms, application-code: 104ms)
+ GET / 200 in 97ms (next.js: 3ms, application-code: 94ms)
+ GET / 200 in 106ms (next.js: 3ms, application-code: 102ms)
+ GET /cart 200 in 151ms (next.js: 7ms, application-code: 144ms)
+ GET / 200 in 81ms (next.js: 5ms, application-code: 76ms)
+ GET /categories 200 in 44ms (next.js: 3ms, application-code: 41ms)
+ GET /categories 200 in 91ms (next.js: 3ms, application-code: 88ms)
+ GET /cart 200 in 97ms (next.js: 4ms, application-code: 93ms)
+ GET / 200 in 58ms (next.js: 3ms, application-code: 54ms)
+ GET /categories 200 in 38ms (next.js: 1.9ms, application-code: 36ms)
+ GET /cart 200 in 110ms (next.js: 6ms, application-code: 105ms)
+ GET / 200 in 69ms (next.js: 2ms, application-code: 66ms)
+ GET /cart 200 in 76ms (next.js: 4ms, application-code: 72ms)
+ GET / 200 in 130ms (next.js: 4ms, application-code: 126ms)
+ GET /categories 200 in 99ms (next.js: 4ms, application-code: 94ms)
+ GET /categories 200 in 137ms (next.js: 5ms, application-code: 132ms)
+ GET /cart 200 in 140ms (next.js: 5ms, application-code: 134ms)
+ GET / 200 in 138ms (next.js: 4ms, application-code: 134ms)
+ GET /categories 200 in 114ms (next.js: 4ms, application-code: 109ms)
+ GET /cart 200 in 62ms (next.js: 2ms, application-code: 59ms)
+ GET / 200 in 62ms (next.js: 3ms, application-code: 60ms)
+ GET /cart 200 in 39ms (next.js: 3ms, application-code: 37ms)
+ GET / 200 in 69ms (next.js: 3ms, application-code: 66ms)
+ GET /categories 200 in 51ms (next.js: 1.8ms, application-code: 49ms)
+ GET /categories 200 in 62ms (next.js: 2ms, application-code: 60ms)
+ GET /cart 200 in 59ms (next.js: 3ms, application-code: 56ms)
+ GET / 200 in 45ms (next.js: 3ms, application-code: 42ms)
+ GET /categories 200 in 37ms (next.js: 1.8ms, application-code: 36ms)
+ GET /cart 200 in 87ms (next.js: 5ms, application-code: 82ms)
+ GET / 200 in 47ms (next.js: 3ms, application-code: 44ms)
+ GET /cart 200 in 45ms (next.js: 1.8ms, application-code: 43ms)
+ GET / 200 in 58ms (next.js: 3ms, application-code: 54ms)
+✓ Compiled in 555ms
+ GET / 200 in 43ms (next.js: 3ms, application-code: 39ms)
+ GET / 200 in 79ms (next.js: 3ms, application-code: 75ms)
+ GET / 200 in 39ms (next.js: 2ms, application-code: 37ms)
+ GET / 200 in 33ms (next.js: 1.7ms, application-code: 31ms)
+ GET / 200 in 42ms (next.js: 2ms, application-code: 40ms)
+ GET /cart 200 in 48ms (next.js: 7ms, application-code: 41ms)
+ GET /product 200 in 73ms (next.js: 3ms, application-code: 69ms)
+ GET /cart 200 in 65ms (next.js: 4ms, application-code: 61ms)
+ GET /checkout 200 in 53ms (next.js: 4ms, application-code: 49ms)
+ GET /cart 200 in 31ms (next.js: 4ms, application-code: 28ms)
+ GET /checkout 200 in 34ms (next.js: 5ms, application-code: 29ms)
+ POST /api/checkout 503 in 33ms (next.js: 3ms, application-code: 30ms)
+ GET / 200 in 42ms (next.js: 2ms, application-code: 40ms)
+ GET /categories 200 in 48ms (next.js: 4ms, application-code: 44ms)
+ GET /categories 200 in 88ms (next.js: 4ms, application-code: 83ms)
+ GET /cart 200 in 87ms (next.js: 4ms, application-code: 83ms)
+ GET / 200 in 48ms (next.js: 3ms, application-code: 45ms)
+ GET /categories 200 in 74ms (next.js: 4ms, application-code: 69ms)
+ GET /cart 200 in 47ms (next.js: 5ms, application-code: 42ms)
+ GET / 200 in 43ms (next.js: 3ms, application-code: 40ms)
+ GET / 200 in 36ms (next.js: 3ms, application-code: 33ms)
+ GET / 200 in 45ms (next.js: 3ms, application-code: 43ms)
+ GET /cart 200 in 66ms (next.js: 3ms, application-code: 63ms)
+ GET /product 200 in 44ms (next.js: 3ms, application-code: 40ms)
+ GET /cart 200 in 43ms (next.js: 4ms, application-code: 40ms)
+ GET /checkout 200 in 38ms (next.js: 5ms, application-code: 33ms)
+ GET /cart 200 in 53ms (next.js: 4ms, application-code: 48ms)
+ GET /checkout 200 in 65ms (next.js: 5ms, application-code: 60ms)
+ POST /api/checkout 503 in 21ms (next.js: 2ms, application-code: 19ms)
+ GET / 200 in 42ms (next.js: 4ms, application-code: 39ms)
+ GET /cart 200 in 51ms (next.js: 4ms, application-code: 48ms)
+ GET /product 200 in 64ms (next.js: 4ms, application-code: 60ms)
+ GET /cart 200 in 57ms (next.js: 2ms, application-code: 55ms)
+ GET /checkout 200 in 54ms (next.js: 4ms, application-code: 50ms)
+ GET /cart 200 in 26ms (next.js: 3ms, application-code: 23ms)
+ GET /checkout 200 in 27ms (next.js: 2ms, application-code: 25ms)
+ POST /api/checkout 503 in 24ms (next.js: 2ms, application-code: 22ms)
+ GET / 200 in 66ms (next.js: 4ms, application-code: 62ms)
+ GET /cart 200 in 68ms (next.js: 4ms, application-code: 64ms)
+ GET /product 200 in 67ms (next.js: 4ms, application-code: 63ms)
+ GET /cart 200 in 46ms (next.js: 3ms, application-code: 42ms)
+ GET /checkout 200 in 36ms (next.js: 3ms, application-code: 33ms)
+ GET /cart 200 in 36ms (next.js: 5ms, application-code: 31ms)
+ GET /checkout 200 in 32ms (next.js: 2ms, application-code: 30ms)
+ POST /api/checkout 503 in 19ms (next.js: 1.7ms, application-code: 17ms)
+ GET / 200 in 64ms (next.js: 3ms, application-code: 61ms)
+ GET /cart 200 in 68ms (next.js: 3ms, application-code: 64ms)
+ GET /product 200 in 63ms (next.js: 2ms, application-code: 60ms)
+ GET /cart 200 in 38ms (next.js: 1.7ms, application-code: 36ms)
+ GET /checkout 200 in 40ms (next.js: 5ms, application-code: 35ms)
+ GET /cart 200 in 30ms (next.js: 3ms, application-code: 27ms)
+ GET /checkout 200 in 30ms (next.js: 4ms, application-code: 27ms)
+ POST /api/checkout 503 in 17ms (next.js: 1.7ms, application-code: 15ms)
+ GET / 200 in 71ms (next.js: 4ms, application-code: 67ms)
+ GET /cart 200 in 40ms (next.js: 1.9ms, application-code: 38ms)
+ GET /product 200 in 53ms (next.js: 2.0ms, application-code: 51ms)
+ GET /cart 200 in 71ms (next.js: 4ms, application-code: 67ms)
+ GET /checkout 200 in 31ms (next.js: 3ms, application-code: 27ms)
+ GET /cart 200 in 23ms (next.js: 3ms, application-code: 21ms)
+ GET /checkout 200 in 35ms (next.js: 4ms, application-code: 31ms)
+ POST /api/checkout 503 in 22ms (next.js: 3ms, application-code: 18ms)
+✓ Compiled in 117ms
+ GET / 200 in 41ms (next.js: 3ms, application-code: 38ms)
+ GET / 200 in 29ms (next.js: 1.6ms, application-code: 27ms)
+ GET / 200 in 67ms (next.js: 3ms, application-code: 64ms)
+ GET / 200 in 54ms (next.js: 2ms, application-code: 52ms)
+ GET / 200 in 57ms (next.js: 3ms, application-code: 54ms)
+ GET / 200 in 43ms (next.js: 4ms, application-code: 40ms)
+ GET / 200 in 53ms (next.js: 2ms, application-code: 51ms)
+ GET /categories 200 in 69ms (next.js: 9ms, application-code: 61ms)
+ GET /product 200 in 42ms (next.js: 5ms, application-code: 36ms)
+ GET /cart 200 in 86ms (next.js: 4ms, application-code: 82ms)
+ GET /wishlist 200 in 40ms (next.js: 5ms, application-code: 34ms)
+ GET /journal 200 in 72ms (next.js: 7ms, application-code: 65ms)
+ GET /support 200 in 79ms (next.js: 10ms, application-code: 69ms)
+ GET /profile 200 in 69ms (next.js: 8ms, application-code: 61ms)
+ GET / 200 in 44ms (next.js: 2ms, application-code: 42ms)
+ GET /product 200 in 48ms (next.js: 3ms, application-code: 45ms)
+ GET /cart 200 in 103ms (next.js: 4ms, application-code: 99ms)
+ GET /cart 200 in 33ms (next.js: 2ms, application-code: 31ms)
+ GET /product 200 in 79ms (next.js: 3ms, application-code: 76ms)
+ GET /cart 200 in 85ms (next.js: 4ms, application-code: 81ms)
+ GET / 200 in 35ms (next.js: 2ms, application-code: 33ms)
+ GET /cart 200 in 63ms (next.js: 4ms, application-code: 59ms)
+ GET /product 200 in 107ms (next.js: 5ms, application-code: 103ms)
+ GET /cart 200 in 72ms (next.js: 5ms, application-code: 67ms)
+ GET /checkout 200 in 40ms (next.js: 4ms, application-code: 35ms)
+ GET /cart 200 in 44ms (next.js: 5ms, application-code: 40ms)
+ GET /checkout 200 in 42ms (next.js: 5ms, application-code: 37ms)
+ POST /api/checkout 503 in 31ms (next.js: 2ms, application-code: 29ms)
+ GET / 200 in 42ms (next.js: 3ms, application-code: 39ms)
+ GET /product 200 in 41ms (next.js: 3ms, application-code: 38ms)
+ GET /product 200 in 87ms (next.js: 3ms, application-code: 83ms)
+ GET /wishlist 200 in 63ms (next.js: 4ms, application-code: 59ms)
+ GET /wishlist 200 in 39ms (next.js: 2ms, application-code: 37ms)
+ GET / 200 in 51ms (next.js: 2ms, application-code: 49ms)
+ GET /categories 200 in 55ms (next.js: 2ms, application-code: 52ms)
+ GET /categories 200 in 98ms (next.js: 3ms, application-code: 95ms)
+ GET /cart 200 in 93ms (next.js: 8ms, application-code: 85ms)
+ GET / 200 in 66ms (next.js: 4ms, application-code: 62ms)
+ GET /categories 200 in 41ms (next.js: 2ms, application-code: 39ms)
+ GET /cart 200 in 60ms (next.js: 3ms, application-code: 56ms)
+ GET / 200 in 51ms (next.js: 3ms, application-code: 48ms)
+ GET /categories 200 in 43ms (next.js: 3ms, application-code: 41ms)
+ GET / 200 in 92ms (next.js: 4ms, application-code: 88ms)
+ GET /categories 200 in 77ms (next.js: 5ms, application-code: 72ms)
+ GET /product 200 in 91ms (next.js: 5ms, application-code: 86ms)
+ GET /journal 200 in 82ms (next.js: 5ms, application-code: 78ms)
+ GET /support 200 in 82ms (next.js: 3ms, application-code: 79ms)
+ GET /wishlist 200 in 45ms (next.js: 1.7ms, application-code: 43ms)
+ GET /cart 200 in 33ms (next.js: 3ms, application-code: 30ms)
+ GET /profile 200 in 50ms (next.js: 3ms, application-code: 47ms)
+ GET / 200 in 65ms (next.js: 2ms, application-code: 63ms)
+ GET / 200 in 48ms (next.js: 2ms, application-code: 46ms)
+ GET /categories 200 in 33ms (next.js: 1.6ms, application-code: 32ms)
+ GET /product 200 in 62ms (next.js: 4ms, application-code: 58ms)
+ GET /cart 200 in 56ms (next.js: 5ms, application-code: 51ms)
+ GET /wishlist 200 in 38ms (next.js: 1.8ms, application-code: 36ms)
+ GET /journal 200 in 77ms (next.js: 3ms, application-code: 73ms)
+ GET /support 200 in 63ms (next.js: 4ms, application-code: 58ms)
+ GET /profile 200 in 71ms (next.js: 5ms, application-code: 65ms)
+ GET / 200 in 50ms (next.js: 3ms, application-code: 47ms)
+ GET / 200 in 47ms (next.js: 2ms, application-code: 45ms)
+ GET / 200 in 51ms (next.js: 4ms, application-code: 47ms)
+ GET / 200 in 40ms (next.js: 2ms, application-code: 38ms)
+ GET / 200 in 37ms (next.js: 1.8ms, application-code: 36ms)
+ GET /categories 200 in 36ms (next.js: 4ms, application-code: 32ms)
+ GET /product 200 in 50ms (next.js: 4ms, application-code: 45ms)
+ GET /cart 200 in 74ms (next.js: 4ms, application-code: 70ms)
+ GET /wishlist 200 in 68ms (next.js: 3ms, application-code: 65ms)
+ GET /journal 200 in 46ms (next.js: 4ms, application-code: 42ms)
+ GET /support 200 in 85ms (next.js: 4ms, application-code: 81ms)
+ GET /profile 200 in 52ms (next.js: 3ms, application-code: 49ms)
+ GET / 200 in 53ms (next.js: 1.7ms, application-code: 51ms)
+ GET /product 200 in 49ms (next.js: 3ms, application-code: 47ms)
+ GET /cart 200 in 54ms (next.js: 4ms, application-code: 50ms)
+ GET /cart 200 in 63ms (next.js: 4ms, application-code: 59ms)
+ GET /product 200 in 49ms (next.js: 3ms, application-code: 46ms)
+ GET /cart 200 in 78ms (next.js: 5ms, application-code: 73ms)
+ GET / 200 in 37ms (next.js: 3ms, application-code: 34ms)
+ GET /cart 200 in 47ms (next.js: 4ms, application-code: 43ms)
+ GET /product 200 in 43ms (next.js: 3ms, application-code: 40ms)
+ GET /cart 200 in 55ms (next.js: 4ms, application-code: 51ms)
+ GET /checkout 200 in 44ms (next.js: 3ms, application-code: 40ms)
+ GET /cart 200 in 35ms (next.js: 4ms, application-code: 31ms)
+ GET /checkout 200 in 26ms (next.js: 3ms, application-code: 23ms)
+ POST /api/checkout 503 in 55ms (next.js: 3ms, application-code: 52ms)
+ GET / 200 in 43ms (next.js: 3ms, application-code: 39ms)
+ GET /product 200 in 45ms (next.js: 3ms, application-code: 42ms)
+ GET /product 200 in 46ms (next.js: 3ms, application-code: 42ms)
+ GET /wishlist 200 in 73ms (next.js: 4ms, application-code: 69ms)
+ GET /wishlist 200 in 41ms (next.js: 3ms, application-code: 38ms)
+ GET / 200 in 65ms (next.js: 4ms, application-code: 61ms)
+ GET /categories 200 in 44ms (next.js: 2ms, application-code: 42ms)
+ GET /categories 200 in 60ms (next.js: 2ms, application-code: 58ms)
+ GET /cart 200 in 52ms (next.js: 4ms, application-code: 48ms)
+ GET / 200 in 44ms (next.js: 2ms, application-code: 41ms)
+ GET /categories 200 in 71ms (next.js: 3ms, application-code: 68ms)
+ GET /cart 200 in 85ms (next.js: 4ms, application-code: 81ms)
+ GET / 200 in 47ms (next.js: 3ms, application-code: 44ms)
+ GET /categories 200 in 117ms (next.js: 3ms, application-code: 114ms)
+ GET / 200 in 125ms (next.js: 4ms, application-code: 121ms)
+ GET /categories 200 in 119ms (next.js: 4ms, application-code: 115ms)
+ GET /product 200 in 105ms (next.js: 3ms, application-code: 102ms)
+ GET /journal 200 in 136ms (next.js: 5ms, application-code: 131ms)
+ GET /support 200 in 153ms (next.js: 4ms, application-code: 149ms)
+ GET /wishlist 200 in 103ms (next.js: 6ms, application-code: 97ms)
+ GET /cart 200 in 115ms (next.js: 5ms, application-code: 109ms)
+ GET /profile 200 in 121ms (next.js: 5ms, application-code: 116ms)
+ GET / 200 in 115ms (next.js: 5ms, application-code: 109ms)
+ GET / 200 in 90ms (next.js: 3ms, application-code: 86ms)
+ GET /categories 200 in 104ms (next.js: 6ms, application-code: 98ms)
+ GET /product 200 in 131ms (next.js: 7ms, application-code: 125ms)
+ GET / 200 in 136ms (next.js: 4ms, application-code: 132ms)
+ GET /cart 200 in 241ms (next.js: 6ms, application-code: 235ms)
+ GET /wishlist 200 in 140ms (next.js: 8ms, application-code: 132ms)
+ GET /journal 200 in 135ms (next.js: 6ms, application-code: 128ms)
+ GET /support 200 in 168ms (next.js: 4ms, application-code: 164ms)
+ GET /profile 200 in 139ms (next.js: 6ms, application-code: 134ms)
+ GET / 200 in 99ms (next.js: 4ms, application-code: 96ms)
+ GET / 200 in 136ms (next.js: 5ms, application-code: 131ms)
+ GET /categories 200 in 103ms (next.js: 3ms, application-code: 100ms)
+ GET / 200 in 100ms (next.js: 3ms, application-code: 97ms)
+ GET / 200 in 168ms (next.js: 5ms, application-code: 164ms)
+ GET / 200 in 135ms (next.js: 4ms, application-code: 130ms)
+ GET /categories 200 in 80ms (next.js: 7ms, application-code: 73ms)
+ GET /product 200 in 100ms (next.js: 6ms, application-code: 94ms)
+ GET /cart 200 in 142ms (next.js: 8ms, application-code: 134ms)
+ GET /wishlist 200 in 105ms (next.js: 5ms, application-code: 100ms)
+ GET /journal 200 in 130ms (next.js: 12ms, application-code: 118ms)
+ GET /support 200 in 120ms (next.js: 7ms, application-code: 113ms)
+ GET /profile 200 in 139ms (next.js: 7ms, application-code: 132ms)
+ GET / 200 in 116ms (next.js: 5ms, application-code: 111ms)
+ GET /product 200 in 54ms (next.js: 3ms, application-code: 51ms)
+ GET /cart 200 in 46ms (next.js: 2ms, application-code: 44ms)
+ GET /cart 200 in 52ms (next.js: 3ms, application-code: 50ms)
+ GET /product 200 in 44ms (next.js: 2ms, application-code: 41ms)
+ GET /cart 200 in 68ms (next.js: 4ms, application-code: 64ms)
+ GET / 200 in 32ms (next.js: 2ms, application-code: 30ms)
+ GET /cart 200 in 58ms (next.js: 2ms, application-code: 56ms)
+ GET /product 200 in 47ms (next.js: 4ms, application-code: 43ms)
+ GET /cart 200 in 77ms (next.js: 5ms, application-code: 72ms)
+ GET /checkout 200 in 28ms (next.js: 3ms, application-code: 25ms)
+ GET /cart 200 in 44ms (next.js: 4ms, application-code: 40ms)
+ GET /checkout 200 in 48ms (next.js: 5ms, application-code: 42ms)
+ POST /api/checkout 503 in 47ms (next.js: 4ms, application-code: 42ms)
+ GET / 200 in 60ms (next.js: 3ms, application-code: 57ms)
+ GET /product 200 in 49ms (next.js: 2ms, application-code: 47ms)
+ GET /product 200 in 89ms (next.js: 4ms, application-code: 85ms)
+ GET /wishlist 200 in 86ms (next.js: 5ms, application-code: 81ms)
+ GET /wishlist 200 in 57ms (next.js: 4ms, application-code: 52ms)
+ GET / 200 in 36ms (next.js: 3ms, application-code: 33ms)
+ GET /categories 200 in 52ms (next.js: 2ms, application-code: 50ms)
+ GET /categories 200 in 66ms (next.js: 4ms, application-code: 61ms)
+ GET /cart 200 in 85ms (next.js: 5ms, application-code: 80ms)
+ GET / 200 in 35ms (next.js: 1.9ms, application-code: 33ms)
+ GET /categories 200 in 45ms (next.js: 2ms, application-code: 43ms)
+ GET /cart 200 in 63ms (next.js: 1.9ms, application-code: 61ms)
+ GET / 200 in 36ms (next.js: 1.8ms, application-code: 34ms)
+ GET /categories 200 in 50ms (next.js: 3ms, application-code: 47ms)
+ GET / 200 in 67ms (next.js: 3ms, application-code: 64ms)
+ GET /categories 200 in 78ms (next.js: 4ms, application-code: 74ms)
+ GET /product 200 in 84ms (next.js: 3ms, application-code: 81ms)
+ GET /journal 200 in 84ms (next.js: 3ms, application-code: 81ms)
+ GET /support 200 in 93ms (next.js: 3ms, application-code: 90ms)
+ GET /wishlist 200 in 67ms (next.js: 3ms, application-code: 64ms)
+ GET /cart 200 in 79ms (next.js: 4ms, application-code: 75ms)
+ GET /profile 200 in 81ms (next.js: 3ms, application-code: 78ms)
+ GET / 200 in 67ms (next.js: 4ms, application-code: 63ms)
+ GET / 200 in 82ms (next.js: 4ms, application-code: 78ms)
+ GET /categories 200 in 49ms (next.js: 1.8ms, application-code: 47ms)
+ GET /product 200 in 78ms (next.js: 4ms, application-code: 73ms)
+ GET /cart 200 in 71ms (next.js: 4ms, application-code: 67ms)
+ GET /wishlist 200 in 73ms (next.js: 4ms, application-code: 69ms)
+ GET /journal 200 in 85ms (next.js: 3ms, application-code: 82ms)
+ GET /support 200 in 87ms (next.js: 4ms, application-code: 83ms)
+ GET /profile 200 in 58ms (next.js: 4ms, application-code: 54ms)
+ GET / 200 in 62ms (next.js: 3ms, application-code: 59ms)
+ GET / 200 in 62ms (next.js: 3ms, application-code: 59ms)
+ GET / 200 in 55ms (next.js: 3ms, application-code: 51ms)
+ GET / 200 in 59ms (next.js: 4ms, application-code: 54ms)
+ GET / 200 in 50ms (next.js: 3ms, application-code: 47ms)
+ GET /categories 200 in 34ms (next.js: 5ms, application-code: 29ms)
+ GET /product 200 in 59ms (next.js: 5ms, application-code: 54ms)
+ GET /cart 200 in 79ms (next.js: 4ms, application-code: 75ms)
+ GET /wishlist 200 in 44ms (next.js: 3ms, application-code: 41ms)
+ GET /journal 200 in 50ms (next.js: 5ms, application-code: 45ms)
+ GET /support 200 in 41ms (next.js: 3ms, application-code: 38ms)
+ GET /profile 200 in 37ms (next.js: 2ms, application-code: 35ms)
+ GET / 200 in 76ms (next.js: 3ms, application-code: 73ms)
+ GET /product 200 in 57ms (next.js: 2ms, application-code: 54ms)
+ GET /cart 200 in 44ms (next.js: 3ms, application-code: 41ms)
+ GET /cart 200 in 44ms (next.js: 4ms, application-code: 40ms)
+ GET /product 200 in 45ms (next.js: 3ms, application-code: 42ms)
+ GET /cart 200 in 80ms (next.js: 4ms, application-code: 76ms)
+ GET / 200 in 36ms (next.js: 2ms, application-code: 34ms)
+ GET /cart 200 in 106ms (next.js: 4ms, application-code: 102ms)
+ GET /product 200 in 96ms (next.js: 5ms, application-code: 92ms)
+ GET /cart 200 in 101ms (next.js: 5ms, application-code: 96ms)
+ GET /checkout 200 in 69ms (next.js: 6ms, application-code: 63ms)
+ GET /cart 200 in 77ms (next.js: 7ms, application-code: 70ms)
+ GET /checkout 200 in 72ms (next.js: 6ms, application-code: 66ms)
+ POST /api/checkout 503 in 69ms (next.js: 5ms, application-code: 64ms)
+ GET / 200 in 107ms (next.js: 6ms, application-code: 102ms)
+ GET /product 200 in 40ms (next.js: 3ms, application-code: 38ms)
+ GET /product 200 in 92ms (next.js: 5ms, application-code: 88ms)
+ GET /wishlist 200 in 72ms (next.js: 4ms, application-code: 68ms)
+ GET /wishlist 200 in 56ms (next.js: 5ms, application-code: 52ms)
+ GET / 200 in 46ms (next.js: 1.9ms, application-code: 44ms)
+ GET /categories 200 in 40ms (next.js: 3ms, application-code: 37ms)
+ GET /categories 200 in 44ms (next.js: 1.6ms, application-code: 42ms)
+ GET /cart 200 in 43ms (next.js: 4ms, application-code: 40ms)
+ GET / 200 in 41ms (next.js: 2ms, application-code: 39ms)
+ GET /categories 200 in 44ms (next.js: 3ms, application-code: 41ms)
+ GET /cart 200 in 69ms (next.js: 3ms, application-code: 66ms)
+ GET / 200 in 46ms (next.js: 4ms, application-code: 42ms)
+ GET /categories 200 in 43ms (next.js: 2ms, application-code: 41ms)
+ GET / 200 in 39ms (next.js: 2ms, application-code: 37ms)
+ GET /categories 200 in 40ms (next.js: 2ms, application-code: 38ms)
+ GET /product 200 in 44ms (next.js: 1.9ms, application-code: 42ms)
+ GET /journal 200 in 63ms (next.js: 1.8ms, application-code: 61ms)
+ GET /support 200 in 48ms (next.js: 2ms, application-code: 46ms)
+ GET /wishlist 200 in 36ms (next.js: 1.5ms, application-code: 34ms)
+ GET /cart 200 in 66ms (next.js: 2ms, application-code: 63ms)
+ GET /profile 200 in 62ms (next.js: 5ms, application-code: 58ms)
+ GET / 200 in 61ms (next.js: 2ms, application-code: 59ms)
+ GET / 200 in 41ms (next.js: 1.8ms, application-code: 39ms)
+ GET /categories 200 in 74ms (next.js: 4ms, application-code: 70ms)
+ GET /product 200 in 77ms (next.js: 4ms, application-code: 73ms)
+ GET /cart 200 in 78ms (next.js: 4ms, application-code: 74ms)
+ GET /wishlist 200 in 63ms (next.js: 4ms, application-code: 59ms)
+ GET /journal 200 in 47ms (next.js: 1.9ms, application-code: 45ms)
+ GET /support 200 in 58ms (next.js: 3ms, application-code: 56ms)
+ GET /profile 200 in 65ms (next.js: 4ms, application-code: 61ms)
+ GET / 200 in 47ms (next.js: 3ms, application-code: 44ms)
+ GET / 200 in 73ms (next.js: 5ms, application-code: 68ms)
+ GET / 200 in 56ms (next.js: 2ms, application-code: 54ms)
+ GET / 200 in 58ms (next.js: 3ms, application-code: 55ms)
+ GET / 200 in 50ms (next.js: 2.0ms, application-code: 48ms)
+ GET / 200 in 58ms (next.js: 3ms, application-code: 54ms)
+ GET /product 200 in 65ms (next.js: 4ms, application-code: 61ms)
+ GET /cart 200 in 80ms (next.js: 3ms, application-code: 77ms)
+ GET /cart 200 in 35ms (next.js: 2ms, application-code: 33ms)
+ GET /product 200 in 61ms (next.js: 4ms, application-code: 57ms)
+ GET /cart 200 in 76ms (next.js: 4ms, application-code: 72ms)
+ GET / 200 in 42ms (next.js: 1.6ms, application-code: 40ms)
+ GET /cart 200 in 45ms (next.js: 3ms, application-code: 41ms)
+ GET /product 200 in 64ms (next.js: 5ms, application-code: 59ms)
+ GET /cart 200 in 52ms (next.js: 4ms, application-code: 48ms)
+ GET /checkout 200 in 44ms (next.js: 3ms, application-code: 41ms)
+ GET /cart 200 in 28ms (next.js: 4ms, application-code: 24ms)
+ GET /checkout 200 in 35ms (next.js: 3ms, application-code: 32ms)
+ POST /api/checkout 503 in 51ms (next.js: 5ms, application-code: 46ms)
+ GET / 200 in 33ms (next.js: 1.6ms, application-code: 31ms)
+ GET /product 200 in 76ms (next.js: 4ms, application-code: 72ms)
+ GET /product 200 in 257ms (next.js: 7ms, application-code: 250ms)
+ GET /wishlist 200 in 104ms (next.js: 6ms, application-code: 98ms)
+ GET /wishlist 200 in 30ms (next.js: 3ms, application-code: 28ms)
+ GET / 200 in 37ms (next.js: 1.8ms, application-code: 35ms)
+ GET /categories 200 in 28ms (next.js: 1.6ms, application-code: 27ms)
+ GET /categories 200 in 48ms (next.js: 4ms, application-code: 44ms)
+ GET /cart 200 in 33ms (next.js: 1.2ms, application-code: 32ms)
+ GET / 200 in 25ms (next.js: 1.7ms, application-code: 24ms)
+ GET /categories 200 in 29ms (next.js: 1.7ms, application-code: 27ms)
+ GET /cart 200 in 53ms (next.js: 3ms, application-code: 50ms)
+ GET / 200 in 26ms (next.js: 1.6ms, application-code: 25ms)
+ GET /categories 200 in 26ms (next.js: 1.5ms, application-code: 25ms)
+ GET / 200 in 34ms (next.js: 4ms, application-code: 30ms)
+ GET /categories 200 in 33ms (next.js: 1.3ms, application-code: 32ms)
+ GET /product 200 in 38ms (next.js: 2ms, application-code: 36ms)
+ GET /journal 200 in 45ms (next.js: 2ms, application-code: 43ms)
+ GET /support 200 in 51ms (next.js: 1.9ms, application-code: 49ms)
+ GET /wishlist 200 in 45ms (next.js: 3ms, application-code: 42ms)
+ GET /cart 200 in 37ms (next.js: 2ms, application-code: 35ms)
+ GET /profile 200 in 37ms (next.js: 2.0ms, application-code: 35ms)
+ GET / 200 in 28ms (next.js: 1.6ms, application-code: 27ms)
+ GET / 200 in 26ms (next.js: 1.3ms, application-code: 25ms)
+ GET /categories 200 in 22ms (next.js: 1.4ms, application-code: 21ms)
+ GET /product 200 in 38ms (next.js: 2ms, application-code: 36ms)
+ GET /cart 200 in 32ms (next.js: 3ms, application-code: 29ms)
+ GET /wishlist 200 in 21ms (next.js: 1.4ms, application-code: 19ms)
+ GET /journal 200 in 28ms (next.js: 1.2ms, application-code: 26ms)
+ GET /support 200 in 35ms (next.js: 2ms, application-code: 33ms)
+ GET /profile 200 in 25ms (next.js: 1.8ms, application-code: 23ms)
+ GET / 200 in 78ms (next.js: 6ms, application-code: 72ms)
+ GET / 200 in 41ms (next.js: 2ms, application-code: 38ms)
+ GET / 200 in 37ms (next.js: 2ms, application-code: 35ms)
+ GET / 200 in 34ms (next.js: 2ms, application-code: 32ms)
+ GET / 200 in 39ms (next.js: 2ms, application-code: 36ms)
+ GET /wishlist 200 in 30ms (next.js: 4ms, application-code: 27ms)
+ GET /cart 200 in 27ms (next.js: 1.7ms, application-code: 25ms)
+ GET /checkout 200 in 27ms (next.js: 2.0ms, application-code: 25ms)
+ GET / 200 in 22ms (next.js: 1.9ms, application-code: 20ms)
+✓ Compiled in 895ms
+ GET / 200 in 30ms (next.js: 1.7ms, application-code: 29ms)
+ GET / 200 in 40ms (next.js: 2ms, application-code: 38ms)
+[?25h
