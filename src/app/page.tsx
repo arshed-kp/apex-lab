@@ -10,8 +10,9 @@ import { Header } from "@/components/Header";
 import { ProductQuantityControl } from "@/components/ProductQuantityControl";
 import { WishlistButton } from "@/components/WishlistButton";
 import { PRODUCTS, type ShopProduct } from "@/components/ShopState";
+import { productHref } from "@/lib/products";
 
-const HERO_IMAGE = "/hero-performance.webp";
+const HERO_IMAGE = "/hero-athlete-blend.webp";
 
 const WHATSAPP_NUMBER = "919746993714";
 const SUPPORT_EMAIL = "support@apexlabs.in";
@@ -108,28 +109,32 @@ function ProductCard({ product }: { product: ShopProduct }) {
   return (
     <article className="group flex min-w-0 flex-col overflow-hidden rounded-2xl border border-white/5 bg-surface-container-low shadow-lg transition-transform duration-300 hover:-translate-y-1 hover:shadow-2xl">
       <div className="relative aspect-square overflow-hidden bg-surface-container-lowest">
-        <Image
-          src={product.img}
-          alt={product.name}
-          fill
-          sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
-          className="object-contain p-5 transition-transform duration-500 group-hover:scale-105"
-        />
-        <span className="absolute left-3 top-3 rounded-full bg-surface/85 px-2.5 py-1 font-label-caps text-[9px] font-bold uppercase tracking-widest text-primary-fixed backdrop-blur">
+        <Link href={productHref(product)} aria-label={`View ${product.name}`} className="absolute inset-0 z-10">
+          <Image
+            src={product.img}
+            alt={product.name}
+            fill
+            sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
+            className="object-contain p-5 transition-transform duration-500 group-hover:scale-105"
+          />
+        </Link>
+        <span className="absolute left-3 top-3 z-20 rounded-full bg-surface/85 px-2.5 py-1 font-label-caps text-[9px] font-bold uppercase tracking-widest text-primary-fixed backdrop-blur">
           {product.tag}
         </span>
         <WishlistButton
           productId={product.id}
           productName={product.name}
           size="sm"
-          className="absolute right-2 top-2 rounded-full bg-surface/85 backdrop-blur"
+          className="absolute right-2 top-2 z-20 rounded-full bg-surface/85 backdrop-blur"
         />
       </div>
 
       <div className="flex flex-1 flex-col gap-3 p-4">
         <div className="min-w-0">
           <h3 className="line-clamp-2 font-headline-sm text-[15px] font-bold uppercase leading-snug text-on-surface">
-            {product.name}
+            <Link href={productHref(product)} className="hover:text-primary-fixed">
+              {product.name}
+            </Link>
           </h3>
           <p className="mt-1 truncate font-label-caps text-[10px] uppercase tracking-wide text-on-surface-variant">
             {product.meta}
@@ -203,72 +208,77 @@ export default function HomePage() {
   return (
     <>
       <Header />
-      <main className="min-w-0 bg-surface pb-28 pt-16 text-on-surface lg:pb-0">
-        <section aria-labelledby="hero-heading" className="relative overflow-hidden border-b border-white/5 bg-surface-container-low">
-          <div className="absolute inset-0">
-            <Image
-              src={HERO_IMAGE}
-              alt="Fuel Your Performance hero visual"
-              fill
-              priority
-              sizes="100vw"
-              className="object-cover object-center"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-surface via-surface/80 to-surface/30 sm:bg-gradient-to-r sm:from-surface sm:via-surface/80 sm:to-surface/20" />
-          </div>
-          <div className="pointer-events-none absolute -left-24 top-10 h-72 w-72 rounded-full bg-primary-fixed/10 blur-3xl" />
-          <div className="pointer-events-none absolute -right-20 bottom-0 h-72 w-72 rounded-full bg-secondary/10 blur-3xl" />
+      <main className="min-w-0 bg-surface pb-28 text-on-surface lg:pb-0">
+        <section aria-labelledby="hero-heading" className="hero-shell relative isolate min-h-[100svh] overflow-hidden pt-16">
+          <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-20 bg-[radial-gradient(ellipse_at_72%_38%,rgba(190,245,0,0.08),transparent_46%)]" />
+          <div aria-hidden="true" className="hero-glow hero-glow-float pointer-events-none absolute right-[1%] top-[10%] -z-10 h-[32rem] w-[32rem] rounded-full opacity-70 lg:right-[5%] lg:top-[6%] lg:h-[46rem] lg:w-[46rem]" />
+          <div aria-hidden="true" className="pointer-events-none absolute -right-[22%] top-[14%] -z-10 h-px w-[78vw] -rotate-[22deg] bg-gradient-to-r from-transparent via-primary-fixed/20 to-transparent" />
+          <div aria-hidden="true" className="pointer-events-none absolute -right-[12%] bottom-[18%] -z-10 h-px w-[56vw] -rotate-[22deg] bg-gradient-to-r from-transparent via-white/10 to-transparent" />
 
-          <div className="relative mx-auto flex min-h-[560px] max-w-7xl flex-col justify-center px-margin-mobile py-20 sm:min-h-[620px] lg:min-h-[680px]">
-            <div className="relative z-10 max-w-2xl">
-              <span className="inline-flex w-fit items-center gap-2 rounded-full border border-primary-fixed/30 bg-primary-fixed/10 px-3 py-1.5 font-label-caps text-[10px] font-bold uppercase tracking-[0.2em] text-primary-fixed">
-                <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-primary-fixed" />
-                Apex Labs Sports Nutrition
-              </span>
+          <div className="relative mx-auto grid min-h-[calc(100svh-4rem)] max-w-7xl grid-cols-1 items-center gap-6 px-margin-mobile pb-24 pt-8 sm:gap-10 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-8 lg:pb-14 lg:pt-10">
+            <div className="relative z-20 max-w-2xl">
+              <div className="hero-fade-up flex items-center gap-3">
+                <span aria-hidden="true" className="h-px w-8 bg-primary-fixed/70" />
+                <span className="font-label-caps text-[10px] font-bold uppercase tracking-[0.26em] text-primary-fixed sm:text-[11px]">
+                  APEX LABS <span className="mx-1 text-on-surface-variant/60">/</span> PERFORMANCE NUTRITION
+                </span>
+              </div>
+
               <h1
                 id="hero-heading"
-                className="mt-6 font-display-hero-mobile text-[42px] font-black uppercase leading-[0.95] tracking-tight text-on-surface sm:text-6xl lg:text-7xl"
+                className="hero-fade-up mt-5 font-display-hero-mobile text-[clamp(3.25rem,13vw,4.75rem)] font-black uppercase leading-[0.86] tracking-[-0.055em] text-on-surface sm:font-display-hero sm:text-[clamp(4.5rem,9vw,6.75rem)] lg:text-[clamp(4.75rem,6.2vw,6.75rem)]"
               >
-                FUEL YOUR <span className="block text-primary-fixed">PERFORMANCE.</span>
+                <span className="block">PUSH YOUR</span>
+                <span className="block text-primary-fixed">LIMITS.</span>
               </h1>
-              <p className="mt-5 max-w-xl font-body-md text-body-md leading-relaxed text-on-surface-variant">
-                Premium sports nutrition and supplements to support your fitness journey.
+
+              <p className="hero-fade-in mt-5 max-w-lg font-body-md text-body-md leading-relaxed text-on-surface-variant/85">
+                Premium sports nutrition. Fuel your ambition. Perform beyond expectations.
               </p>
-              <div className="mt-8 flex flex-wrap gap-3">
+
+              <div className="hero-fade-in-delayed mt-7 flex flex-wrap items-center gap-3 sm:mt-9">
                 <Link
                   href="/product"
-                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-primary-fixed px-7 py-3.5 font-headline-sm text-sm font-black uppercase tracking-wide text-on-primary-fixed shadow-[0_0_24px_rgba(190,245,0,0.22)] transition-all hover:-translate-y-0.5 hover:bg-primary-fixed-dim"
+                  className="group inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-primary-fixed px-6 py-3 font-headline-sm text-[12px] font-black uppercase tracking-[0.12em] text-on-primary-fixed shadow-[0_0_30px_rgba(190,245,0,0.2)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-primary-fixed-dim hover:shadow-[0_0_40px_rgba(190,245,0,0.32)] sm:px-7"
                 >
                   SHOP NOW
-                  <span aria-hidden="true" className="material-symbols-outlined text-base leading-none">
+                  <span aria-hidden="true" className="material-symbols-outlined text-base leading-none transition-transform duration-300 group-hover:translate-x-1">
                     arrow_forward
                   </span>
                 </Link>
-                <Link
-                  href="/categories"
-                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-outline-variant/40 bg-surface-container px-7 py-3.5 font-headline-sm text-sm font-black uppercase tracking-wide text-on-surface transition-all hover:border-primary-fixed/50 hover:text-primary-fixed"
-                >
-                  EXPLORE PRODUCTS
-                </Link>
               </div>
-              <p className="mt-8 font-label-caps text-[10px] uppercase tracking-[0.18em] text-on-surface-variant">
-                Protein · Oats · Vitamins · Fiber · Ready to Drink
-              </p>
             </div>
 
-            <div className="absolute bottom-6 right-5 z-10 hidden items-center gap-3 sm:flex">
-              <div className="rounded-xl border border-white/10 bg-surface/75 px-4 py-3 backdrop-blur-md">
-                <span className="block font-label-caps text-[9px] uppercase tracking-widest text-primary-fixed">
-                  Built for training days
+            <div className="relative z-10 h-[34svh] min-h-[240px] w-full max-w-[560px] justify-self-center sm:h-[40svh] sm:max-w-none lg:h-[min(68svh,720px)] lg:min-h-[560px] lg:justify-self-end">
+              <div className="hero-athlete-frame hero-reveal absolute inset-0">
+                <Image
+                  src={HERO_IMAGE}
+                  alt="Athlete training with APEX LABS performance nutrition"
+                  fill
+                  unoptimized
+                  loading="eager"
+                  fetchPriority="high"
+                  sizes="(max-width: 1023px) 100vw, 55vw"
+                  className="hero-athlete-image"
+                />
+              </div>
+              <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-[#050607] via-[#050607]/45 to-transparent lg:hidden" />
+
+              <div className="hero-fade-in-delayed absolute bottom-2 right-0 z-20 max-w-[210px] rounded-xl border border-white/10 bg-[#0b0d10]/75 px-3 py-2.5 backdrop-blur-xl sm:bottom-8 sm:max-w-none sm:px-4 sm:py-3 lg:bottom-12 lg:right-4">
+                <span className="block font-label-caps text-[8px] font-bold uppercase tracking-[0.2em] text-primary-fixed sm:text-[9px]">
+                  BUILT FOR PERFORMANCE
                 </span>
-                <span className="mt-1 block font-headline-sm text-sm font-bold uppercase text-on-surface">
-                  Fuel. Recover. Repeat.
+                <span className="mt-1 block font-headline-sm text-[11px] font-bold uppercase tracking-wide text-on-surface sm:text-[13px]">
+                  FUEL. TRAIN. REPEAT.
                 </span>
               </div>
-              <span aria-hidden="true" className="material-symbols-outlined text-3xl text-primary-fixed">
-                arrow_upward
-              </span>
             </div>
+          </div>
+
+          <div aria-hidden="true" className="absolute bottom-20 left-1/2 z-20 flex -translate-x-1/2 flex-col items-center gap-2 lg:bottom-8 lg:left-auto lg:right-8 lg:translate-x-0">
+            <span className="hero-scroll-track">
+              <span className="hero-scroll-dot" />
+            </span>
           </div>
         </section>
 
@@ -401,15 +411,6 @@ export default function HomePage() {
                 Discover nutrition products that fit your goals.
               </p>
             </div>
-            <Link
-              href="/product"
-              className="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-xl bg-on-primary-fixed px-6 py-3.5 font-headline-sm text-sm font-black uppercase tracking-wide text-primary-fixed transition-transform hover:-translate-y-0.5"
-            >
-              EXPLORE ALL PRODUCTS
-              <span aria-hidden="true" className="material-symbols-outlined text-base leading-none">
-                arrow_forward
-              </span>
-            </Link>
           </div>
         </section>
 

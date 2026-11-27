@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Header } from "@/components/Header";
 import { BottomNav } from "@/components/BottomNav";
 import { PRODUCTS, useShop } from "@/components/ShopState";
+import { productHref } from "@/lib/products";
 
 const inr = (n: number) => `₹${n.toLocaleString("en-IN")}`;
 
@@ -21,9 +22,9 @@ export default function WishlistPage() {
         {items.length > 0 && <button onClick={() => { items.forEach(item => addToCart(item)); notify("SAVED ITEMS ADDED TO CART"); }} className="rounded-lg bg-primary-fixed px-3 py-2 font-label-caps text-label-caps font-bold uppercase text-on-primary-fixed">ADD ALL</button>}
       </div>
       {items.map(item => <article key={item.id} className="mb-3 flex gap-3 rounded-xl bg-surface-container p-3 shadow-lg">
-        <img src={item.img} alt={item.name} className="h-28 w-24 shrink-0 rounded-lg bg-surface-container-lowest object-contain p-2" />
+        <Link href={productHref(item)} aria-label={`View ${item.name}`} className="shrink-0"><img src={item.img} alt={item.name} className="h-28 w-24 rounded-lg bg-surface-container-lowest object-contain p-2" /></Link>
         <div className="flex min-w-0 flex-1 flex-col">
-          <div className="flex items-start justify-between gap-2"><h2 className="font-headline-sm text-[13px] font-bold uppercase text-on-surface">{item.name}</h2><button aria-label={`Remove ${item.name} from wishlist`} onClick={() => removeWishlist(item.id)} className="text-outline hover:text-secondary"><span className="material-symbols-outlined">close</span></button></div>
+          <div className="flex items-start justify-between gap-2"><h2 className="font-headline-sm text-[13px] font-bold uppercase text-on-surface"><Link href={productHref(item)} className="hover:text-primary-fixed">{item.name}</Link></h2><button aria-label={`Remove ${item.name} from wishlist`} onClick={() => removeWishlist(item.id)} className="text-outline hover:text-secondary"><span className="material-symbols-outlined">close</span></button></div>
           <p className="mt-1 font-label-caps text-[10px] text-outline">{item.meta}</p>
           <div className="mt-auto flex items-center justify-between pt-2"><span className="font-headline-sm text-[16px] font-bold text-primary-fixed">{inr(item.price)}</span><button onClick={() => { addToCart(item); notify(`${item.name.toUpperCase()} ADDED TO CART`); }} className="rounded bg-surface-container-high px-3 py-1.5 font-label-caps text-[10px] font-bold text-primary-fixed">ADD TO CART</button></div>
         </div>

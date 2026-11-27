@@ -22,7 +22,10 @@ test.beforeEach(async ({ page }) => {
   await page.evaluate(() => {
     localStorage.removeItem("apex-labs-cart-v1");
     localStorage.removeItem("apex-labs-wishlist-v1");
+    sessionStorage.removeItem("apex-labs-checkout-address-v1");
+    sessionStorage.removeItem("apex-labs-checkout-coupon");
   });
+  await page.reload({ waitUntil: "domcontentloaded" });
 });
 
 test.afterEach(async ({ page }, testInfo) => {
@@ -53,14 +56,14 @@ test("header, logo, mobile navigation, footer, and responsive width", async ({ p
     await mobileMenu.click();
     const menu = page.getByRole("navigation", { name: "Mobile navigation" });
     await expect(menu).toBeVisible();
-    for (const label of ["Home", "Shop", "Categories", "About Us", "Contact", "Journal", "Support"]) {
+    for (const label of ["Home", "Shop", "Categories", "Journal", "Support"]) {
       await expect(menu.getByRole("link", { name: label, exact: true })).toBeVisible();
     }
     await page.getByRole("button", { name: "Close navigation menu" }).click();
     await expect(page.getByRole("navigation", { name: "Mobile navigation" })).toBeHidden();
   } else {
     await expect(page.getByRole("navigation", { name: "Main navigation" })).toBeVisible();
-    for (const label of ["Home", "Shop", "Categories", "About Us", "Contact", "Journal", "Support"]) {
+    for (const label of ["Home", "Shop", "Categories", "Journal", "Support"]) {
       await expect(page.getByRole("navigation", { name: "Main navigation" }).getByRole("link", { name: label, exact: true })).toBeVisible();
     }
   }
@@ -74,15 +77,24 @@ test("header, logo, mobile navigation, footer, and responsive width", async ({ p
 
 test("homepage hero, categories, promotions, and contact use the required real content", async ({ page }) => {
   await visit(page, "/");
-  await expect(page.getByRole("heading", { name: "FUEL YOUR PERFORMANCE." })).toBeVisible();
-  await expect(page.getByText("Premium sports nutrition and supplements to support your fitness journey.")).toBeVisible();
+  await expect(page.getByRole("heading", { name: "PUSH YOUR LIMITS." })).toBeVisible();
+  await expect(page.getByText("APEX LABS / PERFORMANCE NUTRITION")).toBeVisible();
+  await expect(page.getByText("Premium sports nutrition. Fuel your ambition. Perform beyond expectations.")).toBeVisible();
+  await expect(page.getByText("BUILT FOR PERFORMANCE")).toBeVisible();
+  await expect(page.getByText("FUEL. TRAIN. REPEAT.")).toBeVisible();
+  await expect(page.locator(".hero-athlete-image")).toHaveAttribute("src", /hero-athlete-blend\.webp/);
+  const heroGeometry = await page.locator('section[aria-labelledby="hero-heading"]').evaluate((element) => ({
+    height: element.getBoundingClientRect().height,
+    viewport: innerHeight,
+  }));
+  expect(heroGeometry.height).toBeGreaterThanOrEqual(heroGeometry.viewport - 1);
   await expect(page.getByRole("link", { name: /SHOP NOW/ })).toHaveAttribute("href", "/product");
-  await expect(page.getByRole("link", { name: /EXPLORE PRODUCTS/ })).toHaveAttribute("href", "/categories");
+  await expect(page.getByRole("link", { name: /EXPLORE PRODUCTS/ })).toHaveCount(0);
   await expect(page.getByRole("heading", { name: "FIND YOUR FUEL" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "FROM OUR CATALOG" })).toBeVisible();
   await expect(page.getByRole("heading", { name: /YOUR FITNESS JOURNEY STARTS HERE\./ })).toBeVisible();
   await expect(page.getByText("Discover nutrition products that fit your goals.")).toBeVisible();
-  await expect(page.getByRole("link", { name: /EXPLORE ALL PRODUCTS/ })).toHaveAttribute("href", "/product");
+  await expect(page.getByRole("link", { name: /EXPLORE ALL PRODUCTS/ })).toHaveCount(0);
   await expect(page.locator("#contact").getByText("support@apexlabs.in")).toBeVisible();
   await expect(page.locator("#contact").getByRole("link", { name: /WhatsApp support/ })).toHaveAttribute("href", "https://wa.me/919746993714");
   await expect(page.getByText("1,420 Verified Athlete Reviews")).toHaveCount(0);
@@ -131,7 +143,7 @@ test("homepage flavor selection and quantity sync with the cart", async ({ page 
   await visit(page, "/");
   const card = page.locator("article").filter({ hasText: "ISO-BURST 100% Whey Isolate" });
   await card.getByRole("button", { name: "Vanilla Blast" }).click();
-  await expect(card.getByRole("button", { name: "Vanilla Blast" })).toHaveAttribute("aria-pressed", "true");
+  await expect(card.getByRole("button", { name: "Vanilla Blast", exact: true })).toHaveAttribute("aria-pressed", "true");
   await card.getByRole("button", { name: "Add ISO-BURST 100% Whey Isolate Vanilla Blast to cart" }).click();
   await expect(page.getByRole("link", { name: /Shopping bag, 1 items/ })).toBeVisible();
   await card.getByRole("button", { name: "Increase quantity of ISO-BURST 100% Whey Isolate" }).click();
@@ -169,7 +181,7 @@ test("cart add, quantity, remove, clear, zero totals, and persistence", async ({
   expect(stored).toBe("[]");
 });
 
-test("WhatsApp checkout opens with the current cart", async ({ page }) => {
+test("WhatsApp checkout sends order details and customer details as two separate messages", async ({ page }) => {
   await visit(page, "/cart");
   await expect(page.getByRole("button", { name: /VIA WHATSAPP/ })).toBeDisabled();
 
@@ -178,12 +190,53 @@ test("WhatsApp checkout opens with the current cart", async ({ page }) => {
   await visit(page, "/cart");
   const checkout = page.getByRole("button", { name: /VIA WHATSAPP/ });
   await expect(checkout).toBeEnabled();
-  const popupPromise = page.waitForEvent("popup");
+
+  const orderPopupPromise = page.waitForEvent("popup");
   await checkout.click();
-  const popup = await popupPromise;
-  expect(popup.url()).toContain("https://wa.me/919746993714");
-  expect(decodeURIComponent(popup.url())).toContain("Apex Organic Fuel Oats");
-  await popup.close();
+  const orderPopup = await orderPopupPromise;
+  const orderMessage = decodeURIComponent(orderPopup.url());
+  expect(orderPopup.url()).toContain("https://api.whatsapp.com/send/?phone=919746993714");
+  expect(orderMessage).toContain("🛒 NEW ORDER");
+  expect(orderMessage).toContain("ORDER DETAILS:");
+  expect(orderMessage).toContain("Apex Organic Fuel Oats");
+  expect(orderMessage).toContain("1 × ₹849 = ₹849");
+  expect(orderMessage).toContain("Total Items: 1");
+  expect(orderMessage).toContain("Grand Total: ₹849");
+  expect(orderMessage).not.toContain("Flavor:");
+  expect(orderMessage).not.toContain("CUSTOMER DETAILS");
+  expect(orderMessage).not.toContain("Full Name:");
+  await orderPopup.close();
+
+  await expect(page.getByRole("heading", { name: /Step 1 complete/i })).toBeVisible();
+  const details: [string, string][] = [
+    ["Full name", "Aseel Sharma"],
+    ["Mobile number", "9746993714"],
+    ["Email address", "aseel@example.com"],
+    ["House / building and street", "42 Green Valley Road"],
+    ["Area / locality", "Indiranagar"],
+    ["City", "Bengaluru"],
+    ["State", "Karnataka"],
+    ["PIN code", "560038"],
+  ];
+  for (const [label, value] of details) {
+    await page.getByLabel(label, { exact: false }).fill(value);
+  }
+
+  const customerPopupPromise = page.waitForEvent("popup");
+  await page.getByRole("button", { name: /SEND CUSTOMER DETAILS/ }).click();
+  const customerPopup = await customerPopupPromise;
+  const customerMessage = decodeURIComponent(customerPopup.url());
+  expect(customerPopup.url()).toContain("https://api.whatsapp.com/send/?phone=919746993714");
+  expect(customerMessage).toContain("👤 CUSTOMER DETAILS");
+  expect(customerMessage).toContain("Name: Aseel Sharma");
+  expect(customerMessage).toContain("Phone: 9746993714");
+  expect(customerMessage).toContain("Email: aseel@example.com");
+  expect(customerMessage).toContain("Address: 42 Green Valley Road, Indiranagar, Karnataka");
+  expect(customerMessage).toContain("City: Bengaluru");
+  expect(customerMessage).toContain("PIN Code: 560038");
+  expect(customerMessage).not.toContain("🛒 NEW ORDER");
+  expect(customerMessage).not.toContain("Apex Organic Fuel Oats");
+  await customerPopup.close();
 });
 
 test("wishlist toggle, count, remove, empty state, and persistence", async ({ page }) => {
@@ -196,7 +249,7 @@ test("wishlist toggle, count, remove, empty state, and persistence", async ({ pa
   await expect(page.getByRole("heading", { name: /ISO-BURST/ })).toBeVisible();
   await page.getByRole("button", { name: /Remove .* from wishlist/ }).click();
   await expect(page.getByText("No saved formulas yet.")).toBeVisible();
-  await expect(page.getByRole("link", { name: "Wishlist", exact: true })).toBeVisible();
+  await expect(page.getByRole("link", { name: "BROWSE STACKS" })).toBeVisible();
   await page.reload({ waitUntil: "domcontentloaded" });
   const stored = await page.evaluate(() => localStorage.getItem("apex-labs-wishlist-v1"));
   expect(stored).toBe("[]");
@@ -204,7 +257,7 @@ test("wishlist toggle, count, remove, empty state, and persistence", async ({ pa
 
 test("catalog configurator only shows real flavors and preserves flavor and size variants", async ({ page }) => {
   await visit(page, "/categories");
-  await page.getByRole("button", { name: /Instant Configure/ }).first().click();
+  await page.locator("article").filter({ has: page.getByRole("heading", { name: "Protein Powders" }) }).getByRole("button", { name: "Category Roster" }).click();
   const dialog = page.getByRole("dialog", { name: "Instant product configurator" });
   const vanilla = dialog.getByRole("button", { name: /^Vanilla Blast/ });
   await vanilla.click();
@@ -216,7 +269,7 @@ test("catalog configurator only shows real flavors and preserves flavor and size
   await dialog.getByRole("button", { name: /Add .* Vanilla Blast flavor to cart/ }).click();
 
   await visit(page, "/categories");
-  await page.getByRole("button", { name: /Instant Configure/ }).first().click();
+  await page.locator("article").filter({ has: page.getByRole("heading", { name: "Protein Powders" }) }).getByRole("button", { name: "Category Roster" }).click();
   const secondDialog = page.getByRole("dialog", { name: "Instant product configurator" });
   const doubleDutch = secondDialog.getByRole("button", { name: /^Double Dutch Chocolate/ });
   await expect(doubleDutch).toHaveAttribute("aria-pressed", "true");
@@ -265,7 +318,7 @@ test("product and site routes render without uncaught JavaScript exceptions", as
   for (const route of routes) {
     await visit(page, route);
     await expect(page.locator("header").first()).toBeVisible();
-    await expect(page.locator("main")).toBeVisible();
+    await expect(page.locator("main").first()).toBeVisible();
     const width = await page.evaluate(() => ({ body: document.documentElement.scrollWidth, view: innerWidth }));
     expect(width.body, `horizontal overflow on ${route}`).toBeLessThanOrEqual(width.view);
   }

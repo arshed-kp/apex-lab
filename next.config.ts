@@ -13,6 +13,8 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [{ source: "/checkout", destination: "/cart", permanent: false }];
   },
+
+  
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {

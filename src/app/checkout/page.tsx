@@ -5,35 +5,9 @@ import Link from "next/link";
 import { Header } from "@/components/Header";
 import { BottomNav } from "@/components/BottomNav";
 import { useShop } from "@/components/ShopState";
+import { addressFields, parseAddress, readAddress, saveAddressField, subscribeAddress, validateAddress, type Address, type AddressErrors } from "@/lib/checkout";
 
-type Address = { name: string; phone: string; email: string; street: string; area: string; city: string; state: string; pin: string };
-type AddressField = keyof Address;
-type AddressErrors = Partial<Record<AddressField, string>>;
-const ADDRESS_KEY = "apex-labs-checkout-address-v1";
 const inr = (amount: number) => `₹${amount.toLocaleString("en-IN")}`;
-const subscribeAddress = (callback: () => void) => {
-  window.addEventListener("apex-address-change", callback);
-  window.addEventListener("apex-coupon-change", callback);
-  return () => { window.removeEventListener("apex-address-change", callback); window.removeEventListener("apex-coupon-change", callback); };
-};
-const readAddress = () => sessionStorage.getItem(ADDRESS_KEY) ?? "{}";
-const saveAddressField = (field: AddressField, value: string) => {
-  let previous: Partial<Address> = {};
-  try { previous = JSON.parse(sessionStorage.getItem(ADDRESS_KEY) ?? "{}") as Partial<Address>; } catch { previous = {}; }
-  sessionStorage.setItem(ADDRESS_KEY, JSON.stringify({ ...previous, [field]: value }));
-  window.dispatchEvent(new Event("apex-address-change"));
-};
-
-const addressFields: { name: AddressField; label: string; autoComplete: string; type?: string }[] = [
-  { name: "name", label: "Full name", autoComplete: "name" },
-  { name: "phone", label: "Mobile number", autoComplete: "tel", type: "tel" },
-  { name: "email", label: "Email address", autoComplete: "email", type: "email" },
-  { name: "street", label: "House / building and street", autoComplete: "address-line1" },
-  { name: "area", label: "Area / locality", autoComplete: "address-line2" },
-  { name: "city", label: "City", autoComplete: "address-level2" },
-  { name: "state", label: "State", autoComplete: "address-level1" },
-  { name: "pin", label: "PIN code", autoComplete: "postal-code" },
-];
 
 export default function CheckoutPage() {
   const { cart, ready } = useShop();
@@ -42,25 +16,10 @@ export default function CheckoutPage() {
   const [errors, setErrors] = useState<AddressErrors>({});
   const addressJson = useSyncExternalStore(subscribeAddress, readAddress, () => "{}");
   const coupon = useSyncExternalStore(subscribeAddress, () => sessionStorage.getItem("apex-labs-checkout-coupon") ?? "", () => "");
-  let address: Partial<Address> = {};
-  try { address = JSON.parse(addressJson) as Partial<Address>; } catch { address = {}; }
+  const address: Partial<Address> = parseAddress(addressJson);
   const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
   const discount = coupon === "APEX25" ? Math.round(subtotal * 0.25) : 0;
   const total = Math.max(0, subtotal - discount);
-
-  function validate(data: Partial<Address>): AddressErrors {
-    const next: AddressErrors = {};
-    if (!data.name?.trim() || data.name.trim().length < 2) next.name = "Enter your full name.";
-    const phone = (data.phone ?? "").replace(/[\s()-]/g, "").replace(/^\+91/, "").replace(/^0/, "");
-    if (!/^[6-9]\d{9}$/.test(phone)) next.phone = "Enter a valid 10-digit Indian mobile number.";
-    if (!data.email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) next.email = "Enter a valid email address.";
-    if (!data.street?.trim() || data.street.trim().length < 5) next.street = "Enter your house/building and street.";
-    if (!data.area?.trim()) next.area = "Enter your area or locality.";
-    if (!data.city?.trim()) next.city = "Enter your city.";
-    if (!data.state?.trim()) next.state = "Enter your state.";
-    if (!/^[1-9]\d{5}$/.test(data.pin ?? "")) next.pin = "Enter a valid 6-digit Indian PIN code.";
-    return next;
-  }
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -69,7 +28,7 @@ export default function CheckoutPage() {
       setMessage("Your cart is empty or contains an invalid quantity. Return to your cart and review it.");
       return;
     }
-    const addressErrors = validate(address);
+    const addressErrors = validateAddress(address);
     setErrors(addressErrors);
     if (Object.keys(addressErrors).length) return;
     setBusy(true);

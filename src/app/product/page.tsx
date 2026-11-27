@@ -8,17 +8,9 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { WishlistButton } from "@/components/WishlistButton";
 import { ProductQuantityControl } from "@/components/ProductQuantityControl";
+import { PRODUCT_IMAGES, productHref } from "@/lib/products";
 
-const IMG = {
-  whey:
-    "https://lh3.googleusercontent.com/aida-public/AB6AXuDSoNiZ7UItSyZXAbFFVA7wttFAWvUbk3U2f9bE1w2wZpbk4W7EJX6R6HqjaBax6IP6zkqcmzQRUosoa9aUDLiFZtuPE0rsyVGu7Rxl155HujsUfvnw3wqwNz5l6NMmrl6T9qp8yiQlVmw8Q_TWDj0E6LD924K88J73lG9vvIJXFcS8YSox2u6-ihcpKnJZPG0R-SWFsThu4VDnEo32v6jkLRjFAizEcZig70Fxn5I",
-  label:
-    "https://lh3.googleusercontent.com/aida-public/AB6AXuAFdWr_3nUNFgU2ndz2mNL9NlQyYn5BQCQZIHWIfUJ--BPLaXETKlN6AlJnqpbWzynVXUGaBw9Nz6Wi1qsGmcUnjOLCQ-tuIpegfILRzYFCGfs3jIgNcmROboP8CrOPkqBewQLL0x2e-hNuy_gN4bo6q-aVhBQPYuI9k-_dP6xQHCknpmpYsBX1qEiyrBiUYR04wJFSd0l31N5zkLTrADWak1FKl2bWmXU_QfUcn38",
-  shaker:
-    "https://lh3.googleusercontent.com/aida-public/AB6AXuCJLPSSisGg0n93XqlySHoa010HzU-96W2jJdefEvryF4fCJxNf3tcB7PVUg8MXDl4IlBLXRAutTFMCsEFPyRAvaMIs10s9MyaR1Xubov_VB38WF4A97BHhobA6k-wXUVCRmoBdiLH3o7HI-bRZneRlaP7brfMAA2VmbgHdXWCzh95wqzVNuM8iCrcZ9u5obi7R_twfq7LU3o-IWFq8HFnOl2AMkU8yf5LgWMkjVBM",
-  omega:
-    "https://lh3.googleusercontent.com/aida-public/AB6AXuBU5N4olbxYYIin8Z93wKwE7uXba0tkBbjTXH429_xj70vWArLK7vfh2ikK_1WHzOd6ip12BadGMxpaXx39oCszURjfcWzqgU2TBvakutY4zslyDoZ_-QWqFE8QPfs9wuN7HtW-zoi1SPu7brPZE3IKCMaul0rNxKUQZNs5i3JcuZzCJHgbhxPNHV44qz1zvXyAW4_cuk4iWLsRa-9TA9nHy0K5IXpiTEZfiiqOq7c",
-};
+const IMG = PRODUCT_IMAGES;
 
 const THUMBS = [IMG.whey, IMG.label, IMG.shaker];
 
@@ -51,28 +43,32 @@ function CatalogCard({ product }: { product: ShopProduct }) {
   return (
     <article className="group flex min-w-0 flex-col overflow-hidden rounded-2xl border border-white/5 bg-surface-container-low shadow-lg transition-transform duration-300 hover:-translate-y-1 hover:shadow-2xl">
       <div className="relative aspect-square overflow-hidden bg-surface-container-lowest">
-        <Image
-          src={product.img}
-          alt={product.name}
-          fill
-          sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
-          className="object-contain p-4 transition-transform duration-500 group-hover:scale-105"
-        />
-        <span className="absolute left-3 top-3 rounded-full bg-surface/85 px-2.5 py-1 font-label-caps text-[9px] font-bold uppercase tracking-widest text-primary-fixed backdrop-blur">
+        <Link href={productHref(product)} aria-label={`View ${product.name}`} className="absolute inset-0 z-10">
+          <Image
+            src={product.img}
+            alt={product.name}
+            fill
+            sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
+            className="object-contain p-4 transition-transform duration-500 group-hover:scale-105"
+          />
+        </Link>
+        <span className="absolute left-3 top-3 z-20 rounded-full bg-surface/85 px-2.5 py-1 font-label-caps text-[9px] font-bold uppercase tracking-widest text-primary-fixed backdrop-blur">
           {product.tag}
         </span>
         <WishlistButton
           productId={product.id}
           productName={product.name}
           size="sm"
-          className="absolute right-2 top-2 rounded-full bg-surface/85 backdrop-blur"
+          className="absolute right-2 top-2 z-20 rounded-full bg-surface/85 backdrop-blur"
         />
       </div>
 
       <div className="flex flex-1 flex-col gap-3 p-4">
         <div className="min-w-0">
           <h2 className="line-clamp-2 font-headline-sm text-[15px] font-bold uppercase leading-snug text-on-surface">
-            {product.name}
+            <Link href={productHref(product)} className="hover:text-primary-fixed">
+              {product.name}
+            </Link>
           </h2>
           <p className="mt-1 truncate font-label-caps text-[10px] uppercase tracking-wide text-on-surface-variant">
             {cartMeta}

@@ -1,6 +1,6 @@
 "use client";
 
-import { Suspense, useEffect, useState } from "react";
+import { Suspense, useState } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Header } from "@/components/Header";
@@ -8,21 +8,10 @@ import { BottomNav } from "@/components/BottomNav";
 import { PRODUCTS, useShop } from "@/components/ShopState";
 import { WishlistButton } from "@/components/WishlistButton";
 import { ProductQuantityControl } from "@/components/ProductQuantityControl";
+import { CATEGORY_CONTENT, PRODUCT_IMAGES, productHref, type ProductSpec } from "@/lib/products";
 
-const IMG = {
-  whey:
-    "https://lh3.googleusercontent.com/aida-public/AB6AXuDSoNiZ7UItSyZXAbFFVA7wttFAWvUbk3U2f9bE1w2wZpbk4W7EJX6R6HqjaBax6IP6zkqcmzQRUosoa9aUDLiFZtuPE0rsyVGu7Rxl155HujsUfvnw3wqwNz5l6NMmrl6T9qp8yiQlVmw8Q_TWDj0E6LD924K88J73lG9vvIJXFcS8YSox2u6-ihcpKnJZPG0R-SWFsThu4VDnEo32v6jkLRjFAizEcZig70Fxn5I",
-  oats:
-    "https://lh3.googleusercontent.com/aida-public/AB6AXuDGwhsWA3_mHttjMr1a6QQh8hI29TpnPFn-4VavybrIA8P1Slt7P1E4GoBo0puYERNCjbW4OZVAWd9lsutWfvxhGNn2HtuNu1HCQ9yX8DrHbSfBkytYQQF2IyEbR93vxG1q0vdv9D3cdesIVbdz9AJ3ic8vzfPz3gxwxvxgbhacHWAnm8yD7lxq--FtvxG6G93WgYsEjMYBEguvZFCJoVU2oqNjklXc5uJ2QJomoog",
-  rtd:
-    "https://lh3.googleusercontent.com/aida-public/AB6AXuAjln6_um2fL00YWQlSdKTwpH3JVdCMcyThy8zCH5APdeeRKodcHXOZ4JNIi4aOX2rPugAxcVGgN8igHpgCjCDcDSSHqDItT7zPh_HHrqXQtxIuGBtknGYo3vsFkddffqfh34tSvirc5jdnAnm93wx24shEZ4DVUrLtne5zEdXPTxvU86UXoAegBdmDBOKpLSTlMmZKKYrgi1H73yr26DXZWrBmK0FTOE1Eftk-N5M",
-  multi:
-    "https://lh3.googleusercontent.com/aida-public/AB6AXuC7TQzKVZKiOIMi9RYqNFNn8g5Jt0vrcHLcFj-xvh5DxmJABE1TTi01XkiClh88PoRvA3TbY9XsIYsNV5dglG6RjS5qS7M8EC1ZhXLBGQqV7HCoYyz--I5NEjhWgtLXDVfYWthZqrMJYVQaNLor5GS5OPfnTj8-0Ry0veCVz0O5PGMl2EbcuJw015tkyZRbOA8Ve0qtAif_YM9skqWiCAiGTwY4OG1ROJl6Rh7k_Lk",
-  fiber:
-    "https://lh3.googleusercontent.com/aida-public/AB6AXuC8Hz64FsFvYfr4iKykyk-igaMzzrtkDpu0WPh5uVU1SVCRyKHiW8frd9hE-uJxLWWSK3wqeKK_iCFM8h3FTYcn0C9nbJgcfr-vpR03kPItdFbyUcdwsWPape_8lmUUyGTwVPnnU3sC3NsPP5vk_9vSvDf0NCzZ4imR8O-0U3pAdFHjLx3sdVCCB6UdjN_khyqBQSfYDntAjvqDS3qVPO4uDLQIWjM_KN7WYry8AT4",
-};
+const IMG = PRODUCT_IMAGES;
 
-type Spec = { value: string; label: string; color: string };
 type Category = {
   id: string;
   name: string;
@@ -32,7 +21,7 @@ type Category = {
   metricColor: string;
   desc: string;
   tags: string[];
-  specs: Spec[];
+  specs: ProductSpec[];
   img?: string;
   bg?: string;
   badge1: string;
@@ -52,13 +41,9 @@ const CATEGORIES: Category[] = [
     disciplineColor: "text-primary-fixed",
     metric: "25",
     metricColor: "text-primary-fixed",
-    desc: "Ultra-cold cross-flow microfiltration isolates the purest protein fractions, optimizing rapid muscular protein synthesis and zero digestive friction.",
-    tags: ["Hydrolyzed Isolate", "Cold Whey Blend", "Fermented Pea & Brown Rice", "Clean Mass Anabolic"],
-    specs: [
-      { value: "5.8G", label: "BCAAs", color: "text-on-surface" },
-      { value: "0.2G", label: "Lactose", color: "text-primary-fixed" },
-      { value: "118", label: "Cals/Scoop", color: "text-secondary-fixed" },
-    ],
+    desc: CATEGORY_CONTENT.protein.description,
+    tags: CATEGORY_CONTENT.protein.tags,
+    specs: CATEGORY_CONTENT.protein.specs,
     img: IMG.whey,
     badge1: "100% PURE MICRO-FILTERED",
     badge1Class: "bg-primary-fixed text-on-primary-fixed",
@@ -75,13 +60,9 @@ const CATEGORIES: Category[] = [
     disciplineColor: "text-secondary-fixed",
     metric: "44",
     metricColor: "text-secondary-fixed",
-    desc: "High-altitude whole oat groats fortified with raw organic chia, micronized dark cacao, and cold-pressed peanut meal for slow-release athletic endurance.",
-    tags: ["Rolled Steel Cut Oats", "Instant Chia Blend", "Cacao Peanut Fuel Pouch"],
-    specs: [
-      { value: "12G", label: "Dietary Fiber", color: "text-on-surface" },
-      { value: "LOW GI", label: "Insulin Load", color: "text-secondary-fixed" },
-      { value: "20G", label: "Net Protein", color: "text-primary-fixed" },
-    ],
+    desc: CATEGORY_CONTENT.oats.description,
+    tags: CATEGORY_CONTENT.oats.tags,
+    specs: CATEGORY_CONTENT.oats.specs,
     img: IMG.oats,
     badge1: "COMPLEX GLYCOGEN",
     badge1Class: "bg-secondary-container text-on-secondary-container",
@@ -98,13 +79,9 @@ const CATEGORIES: Category[] = [
     disciplineColor: "text-primary-fixed",
     metric: "30",
     metricColor: "text-primary-fixed",
-    desc: "Hydro-chilled ready-to-consume milk isolate shakes and triple-layered crisp wafer bars for immediate post-training catabolic interruption.",
-    tags: ["RTD 30g Shake", "Salted Caramel Crisp Bar", "Electrolyte Gel Sachet"],
-    specs: [
-      { value: "0G", label: "Added Sugars", color: "text-on-surface" },
-      { value: "550MG", label: "Electrolytes", color: "text-primary-fixed" },
-      { value: "12-PK", label: "Crate Size", color: "text-on-surface" },
-    ],
+    desc: CATEGORY_CONTENT.rtd.description,
+    tags: CATEGORY_CONTENT.rtd.tags,
+    specs: CATEGORY_CONTENT.rtd.specs,
     bg: IMG.rtd,
     badge1: "ZERO PREP TIME",
     badge1Class: "bg-surface-container-highest text-primary-fixed",
@@ -121,13 +98,9 @@ const CATEGORIES: Category[] = [
     disciplineColor: "text-primary-fixed",
     metric: "180",
     metricColor: "text-primary-fixed",
-    desc: "Pharmaceutical-grade micronutrient complexes tailored for heightened metabolic throughput, cardiovascular elasticity, and endocrine support.",
-    tags: ["Elite Multi-Vitamin", "Triple-Strength Omega-3", "D3+K2 5000IU", "Zinc Magnesium Bisglycinate"],
-    specs: [
-      { value: "32", label: "Active Bioactives", color: "text-on-surface" },
-      { value: "1200MG", label: "EPA / DHA", color: "text-secondary-fixed" },
-      { value: "99.8%", label: "Bioavailability", color: "text-primary-fixed" },
-    ],
+    desc: CATEGORY_CONTENT.vitamins.description,
+    tags: CATEGORY_CONTENT.vitamins.tags,
+    specs: CATEGORY_CONTENT.vitamins.specs,
     img: IMG.multi,
     badge1: "CLINICALLY CHELATED",
     badge1Class: "bg-primary-fixed text-on-primary-fixed",
@@ -144,13 +117,9 @@ const CATEGORIES: Category[] = [
     disciplineColor: "text-secondary-fixed",
     metric: "50",
     metricColor: "text-secondary-fixed",
-    desc: "Prebiotic botanical matrix combined with broad-spectrum digestive enzymes to ensure total nutrient assimilation and unyielding gut integrity during intense caloric loads.",
-    tags: ["Prebiotic Dietary Fiber", "Gut Shield Daily Powder", "Full-Spectrum Enzyme Matrix"],
-    specs: [
-      { value: "14", label: "Strains", color: "text-on-surface" },
-      { value: "ZERO", label: "Bloat Factor", color: "text-primary-fixed" },
-      { value: "9G", label: "Soluble Fiber", color: "text-secondary-fixed" },
-    ],
+    desc: CATEGORY_CONTENT.digestive.description,
+    tags: CATEGORY_CONTENT.digestive.tags,
+    specs: CATEGORY_CONTENT.digestive.specs,
     bg: IMG.fiber,
     badge1: "MICROBIOME RESILIENCE",
     badge1Class: "bg-secondary-container text-on-secondary-container",
@@ -199,11 +168,6 @@ function CategoriesContent() {
   const [toast, setToast] = useState<string | null>(null);
 
   const sortModes = ["Popularity", "Highest Rated", "Price: Low-High"];
-
-  useEffect(() => {
-    setActiveFilter(categoryParam || "all");
-    setQuery(queryParam);
-  }, [categoryParam, queryParam]);
 
   const showToast = (msg: string) => {
     setToast(msg);
@@ -603,6 +567,17 @@ function CategoriesContent() {
             </div>
           </div>
 
+          {catalogProduct ? (
+            <Link
+              href={productHref(catalogProduct)}
+              onClick={() => setDrawerSku(null)}
+              className="flex min-h-11 items-center justify-center gap-1.5 rounded-lg border border-primary-fixed/40 px-4 font-label-caps text-label-caps font-bold uppercase tracking-widest text-primary-fixed transition-colors hover:bg-surface-container"
+            >
+              View full product details
+              <span aria-hidden="true" className="material-symbols-outlined text-base">chevron_right</span>
+            </Link>
+          ) : null}
+
           <div className="pt-2 flex flex-col gap-2">
             {catalogProduct && <ProductQuantityControl
               product={{ ...catalogProduct, price: selectedSize?.price ?? catalogProduct.price, mrp: selectedSize?.mrp ?? catalogProduct.mrp, meta: [selectedFlavor, selectedSize?.label].filter(Boolean).join(" • ") || catalogProduct.meta }}
@@ -640,10 +615,17 @@ function CategoriesContent() {
   );
 }
 
+function CategoriesRoute() {
+  const searchParams = useSearchParams();
+  const category = searchParams.get("category") ?? "";
+  const query = searchParams.get("q") ?? "";
+  return <CategoriesContent key={`${category}|${query}`} />;
+}
+
 export default function CategoriesPage() {
   return (
     <Suspense fallback={<div className="min-h-screen bg-surface px-6 pt-24 text-sm text-on-surface-variant">Loading categories…</div>}>
-      <CategoriesContent />
+      <CategoriesRoute />
     </Suspense>
   );
 }
